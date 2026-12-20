@@ -1,0 +1,214 @@
+{
+  "note": "COLOR_0 of NPC_Body is RGBA ubyte normalized: RGB=255 (white, no tint), A = region id / 255. Read the region as round(vertexColor.a * 255).",
+  "coordinateSystem": "glTF: metres, Y-up, NPC faces +Z, NPC left side = +X",
+  "regions": [
+    {
+      "id": 0,
+      "name": "Head",
+      "zone": "Head",
+      "side": "center",
+      "testColor": [
+        0.9,
+        0.2,
+        0.2
+      ],
+      "verts": 6553,
+      "tris": 5102
+    },
+    {
+      "id": 1,
+      "name": "Neck",
+      "zone": "Neck",
+      "side": "center",
+      "testColor": [
+        0.95,
+        0.6,
+        0.15
+      ],
+      "verts": 1598,
+      "tris": 857
+    },
+    {
+      "id": 2,
+      "name": "Chest",
+      "zone": "Torso",
+      "side": "center",
+      "testColor": [
+        0.95,
+        0.9,
+        0.2
+      ],
+      "verts": 6344,
+      "tris": 3124
+    },
+    {
+      "id": 3,
+      "name": "Abdomen_Pelvis",
+      "zone": "Torso",
+      "side": "center",
+      "testColor": [
+        0.6,
+        0.85,
+        0.2
+      ],
+      "verts": 3255,
+      "tris": 2527
+    },
+    {
+      "id": 4,
+      "name": "UpperArm_L",
+      "zone": "Arm_L",
+      "side": "L",
+      "testColor": [
+        0.2,
+        0.8,
+        0.75
+      ],
+      "verts": 1442,
+      "tris": 1487
+    },
+    {
+      "id": 5,
+      "name": "UpperArm_R",
+      "zone": "Arm_R",
+      "side": "R",
+      "testColor": [
+        0.2,
+        0.45,
+        0.85
+      ],
+      "verts": 1426,
+      "tris": 1488
+    },
+    {
+      "id": 6,
+      "name": "Forearm_L",
+      "zone": "Arm_L",
+      "side": "L",
+      "testColor": [
+        0.45,
+        0.85,
+        0.55
+      ],
+      "verts": 1808,
+      "tris": 1292
+    },
+    {
+      "id": 7,
+      "name": "Forearm_R",
+      "zone": "Arm_R",
+      "side": "R",
+      "testColor": [
+        0.35,
+        0.55,
+        0.95
+      ],
+      "verts": 1820,
+      "tris": 1289
+    },
+    {
+      "id": 8,
+      "name": "Hand_L",
+      "zone": "Hand_L",
+      "side": "L",
+      "testColor": [
+        0.85,
+        0.35,
+        0.85
+      ],
+      "verts": 1126,
+      "tris": 1207
+    },
+    {
+      "id": 9,
+      "name": "Hand_R",
+      "zone": "Hand_R",
+      "side": "R",
+      "testColor": [
+        0.6,
+        0.4,
+        0.95
+      ],
+      "verts": 1073,
+      "tris": 1209
+    },
+    {
+      "id": 10,
+      "name": "Thigh_L",
+      "zone": "Leg_L",
+      "side": "L",
+      "testColor": [
+        0.95,
+        0.55,
+        0.65
+      ],
+      "verts": 2166,
+      "tris": 1712
+    },
+    {
+      "id": 11,
+      "name": "Thigh_R",
+      "zone": "Leg_R",
+      "side": "R",
+      "testColor": [
+        0.75,
+        0.35,
+        0.45
+      ],
+      "verts": 2081,
+      "tris": 1700
+    },
+    {
+      "id": 12,
+      "name": "Shin_L",
+      "zone": "Leg_L",
+      "side": "L",
+      "testColor": [
+        0.6,
+        0.6,
+        0.6
+      ],
+      "verts": 1392,
+      "tris": 1002
+    },
+    {
+      "id": 13,
+      "name": "Shin_R",
+      "zone": "Leg_R",
+      "side": "R",
+      "testColor": [
+        0.4,
+        0.4,
+        0.45
+      ],
+      "verts": 1435,
+      "tris": 996
+    },
+    {
+      "id": 14,
+      "name": "Foot_L",
+      "zone": "Foot_L",
+      "side": "L",
+      "testColor": [
+        0.3,
+        0.3,
+        0.3
+      ],
+      "verts": 1458,
+      "tris": 757
+    },
+    {
+      "id": 15,
+      "name": "Foot_R",
+      "zone": "Foot_R",
+      "side": "R",
+      "testColor": [
+        0.15,
+        0.15,
+        0.15
+      ],
+      "verts": 1476,
+      "tris": 757
+    }
+  ]
+}

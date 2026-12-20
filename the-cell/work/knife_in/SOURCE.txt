@@ -1,0 +1,2 @@
+chef_knife.glb: https://mint.gg/free-3d-models/chef-kitchen-knife (CC0 1.0 public domain, download https://mint.gg/free-3d-models/download/chef-kitchen-knife, fetched 2026-12-19, 1,237,072 bytes).
+scaled x0.25, grip origin at handle, +Y to tip -> blade 0.25 m, total 0.475 m.

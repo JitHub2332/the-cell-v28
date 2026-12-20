@@ -1,0 +1,6889 @@
+{
+ "note": "Triangle ranges into NPC_Organs index buffer (triangle units: start, count). Use geometry.addGroup(start*3, count*3) or copy these triangles to tear an organ out.",
+ "organs": {
+  "bone": {
+   "name": "Bone",
+   "parts": [
+    {
+     "id": 0,
+     "name": "Parietal bone",
+     "side": "right"
+    },
+    {
+     "id": 1,
+     "name": "Parietal bone",
+     "side": "left"
+    },
+    {
+     "id": 2,
+     "name": "Sinus of frontal bone",
+     "side": "center"
+    },
+    {
+     "id": 3,
+     "name": "Frontal bone",
+     "side": "center"
+    },
+    {
+     "id": 4,
+     "name": "Occipital bone",
+     "side": "center"
+    },
+    {
+     "id": 5,
+     "name": "Sinus of sphenoid bone",
+     "side": "center"
+    },
+    {
+     "id": 6,
+     "name": "Sphenoid bone",
+     "side": "center"
+    },
+    {
+     "id": 7,
+     "name": "Temporal bone",
+     "side": "right"
+    },
+    {
+     "id": 8,
+     "name": "Ethmoid bone",
+     "side": "center"
+    },
+    {
+     "id": 9,
+     "name": "Inferior nasal concha bone",
+     "side": "right"
+    },
+    {
+     "id": 10,
+     "name": "Lacrimal bone",
+     "side": "right"
+    },
+    {
+     "id": 11,
+     "name": "Nasal bone",
+     "side": "right"
+    },
+    {
+     "id": 12,
+     "name": "Maxilla",
+     "side": "right"
+    },
+    {
+     "id": 13,
+     "name": "Palatine bone",
+     "side": "right"
+    },
+    {
+     "id": 14,
+     "name": "Zygomatic bone",
+     "side": "right"
+    },
+    {
+     "id": 15,
+     "name": "Mandible",
+     "side": "center"
+    },
+    {
+     "id": 16,
+     "name": "Hyoid bone",
+     "side": "center"
+    },
+    {
+     "id": 17,
+     "name": "Malleus",
+     "side": "right"
+    },
+    {
+     "id": 18,
+     "name": "Incus",
+     "side": "right"
+    },
+    {
+     "id": 19,
+     "name": "Stapes",
+     "side": "right"
+    },
+    {
+     "id": 20,
+     "name": "Major alar cartilage",
+     "side": "right"
+    },
+    {
+     "id": 21,
+     "name": "Lateral process of nasal septal cartilage",
+     "side": "right"
+    },
+    {
+     "id": 22,
+     "name": "Nasal septal cartilage",
+     "side": "center"
+    },
+    {
+     "id": 23,
+     "name": "Thyroid cartilage",
+     "side": "center"
+    },
+    {
+     "id": 24,
+     "name": "Cricoid cartilage",
+     "side": "center"
+    },
+    {
+     "id": 25,
+     "name": "Arytenoid cartilage",
+     "side": "right"
+    },
+    {
+     "id": 26,
+     "name": "Corniculate cartilage",
+     "side": "right"
+    },
+    {
+     "id": 27,
+     "name": "Atlas (C1)",
+     "side": "center"
+    },
+    {
+     "id": 28,
+     "name": "Vertebra C6",
+     "side": "center"
+    },
+    {
+     "id": 29,
+     "name": "Vertebra C3",
+     "side": "center"
+    },
+    {
+     "id": 30,
+     "name": "Vertebra C5",
+     "side": "center"
+    },
+    {
+     "id": 31,
+     "name": "Vertebra C7",
+     "side": "center"
+    },
+    {
+     "id": 32,
+     "name": "Vertebra C4",
+     "side": "center"
+    },
+    {
+     "id": 33,
+     "name": "Vertebra T2",
+     "side": "center"
+    },
+    {
+     "id": 34,
+     "name": "Vertebra T3",
+     "side": "center"
+    },
+    {
+     "id": 35,
+     "name": "Vertebra T4",
+     "side": "center"
+    },
+    {
+     "id": 36,
+     "name": "Vertebra T5",
+     "side": "center"
+    },
+    {
+     "id": 37,
+     "name": "Vertebra T6",
+     "side": "center"
+    },
+    {
+     "id": 38,
+     "name": "Vertebra T7",
+     "side": "center"
+    },
+    {
+     "id": 39,
+     "name": "Vertebra T9",
+     "side": "center"
+    },
+    {
+     "id": 40,
+     "name": "Vertebra T10",
+     "side": "center"
+    },
+    {
+     "id": 41,
+     "name": "Vertebra T11",
+     "side": "center"
+    },
+    {
+     "id": 42,
+     "name": "Vertebra T12",
+     "side": "center"
+    },
+    {
+     "id": 43,
+     "name": "Vertebra T8",
+     "side": "center"
+    },
+    {
+     "id": 44,
+     "name": "Vertebra T1",
+     "side": "center"
+    },
+    {
+     "id": 45,
+     "name": "Vertebra L1",
+     "side": "center"
+    },
+    {
+     "id": 46,
+     "name": "Vertebra L2",
+     "side": "center"
+    },
+    {
+     "id": 47,
+     "name": "Vertebra L4",
+     "side": "center"
+    },
+    {
+     "id": 48,
+     "name": "Vertebra L5",
+     "side": "center"
+    },
+    {
+     "id": 49,
+     "name": "Vertebra L3",
+     "side": "center"
+    },
+    {
+     "id": 50,
+     "name": "Coccyx",
+     "side": "center"
+    },
+    {
+     "id": 51,
+     "name": "Fifth rib",
+     "side": "right"
+    },
+    {
+     "id": 52,
+     "name": "First rib",
+     "side": "right"
+    },
+    {
+     "id": 53,
+     "name": "Fourth rib",
+     "side": "right"
+    },
+    {
+     "id": 54,
+     "name": "Second rib",
+     "side": "right"
+    },
+    {
+     "id": 55,
+     "name": "Seventh rib",
+     "side": "right"
+    },
+    {
+     "id": 56,
+     "name": "Sixth rib",
+     "side": "right"
+    },
+    {
+     "id": 57,
+     "name": "Third rib",
+     "side": "right"
+    },
+    {
+     "id": 58,
+     "name": "Eleventh rib",
+     "side": "right"
+    },
+    {
+     "id": 59,
+     "name": "Twelfth rib",
+     "side": "right"
+    },
+    {
+     "id": 60,
+     "name": "Eighth rib",
+     "side": "right"
+    },
+    {
+     "id": 61,
+     "name": "Ninth rib",
+     "side": "right"
+    },
+    {
+     "id": 62,
+     "name": "Tenth rib",
+     "side": "right"
+    },
+    {
+     "id": 63,
+     "name": "Manubrium of sternum",
+     "side": "center"
+    },
+    {
+     "id": 64,
+     "name": "Xiphoid process",
+     "side": "center"
+    },
+    {
+     "id": 65,
+     "name": "Body of sternum",
+     "side": "center"
+    },
+    {
+     "id": 66,
+     "name": "Costal cartilage of first rib",
+     "side": "right"
+    },
+    {
+     "id": 67,
+     "name": "Costal cartilage of second rib",
+     "side": "right"
+    },
+    {
+     "id": 68,
+     "name": "Costal cartilage of third rib",
+     "side": "right"
+    },
+    {
+     "id": 69,
+     "name": "Costal cartilage of fourth rib",
+     "side": "right"
+    },
+    {
+     "id": 70,
+     "name": "Costal cartilage of fifth rib",
+     "side": "right"
+    },
+    {
+     "id": 71,
+     "name": "Costal cartilage of sixth rib",
+     "side": "right"
+    },
+    {
+     "id": 72,
+     "name": "Costal cartilage of seventh rib",
+     "side": "right"
+    },
+    {
+     "id": 73,
+     "name": "Costal cartilage of eighth rib",
+     "side": "right"
+    },
+    {
+     "id": 74,
+     "name": "Costal cartilage of tenth rib",
+     "side": "right"
+    },
+    {
+     "id": 75,
+     "name": "Costal cartilage of ninth rib",
+     "side": "right"
+    },
+    {
+     "id": 76,
+     "name": "Clavicle",
+     "side": "right"
+    },
+    {
+     "id": 77,
+     "name": "Humerus",
+     "side": "right"
+    },
+    {
+     "id": 78,
+     "name": "Patella",
+     "side": "right"
+    },
+    {
+     "id": 79,
+     "name": "Talus",
+     "side": "right"
+    },
+    {
+     "id": 80,
+     "name": "Calcaneus",
+     "side": "right"
+    },
+    {
+     "id": 81,
+     "name": "Navicular bone",
+     "side": "right"
+    },
+    {
+     "id": 82,
+     "name": "Cuboid bone",
+     "side": "right"
+    },
+    {
+     "id": 83,
+     "name": "Intermediate cuneiform bone",
+     "side": "right"
+    },
+    {
+     "id": 84,
+     "name": "Lateral cuneiform bone",
+     "side": "right"
+    },
+    {
+     "id": 85,
+     "name": "Medial cuneiform bone",
+     "side": "right"
+    },
+    {
+     "id": 86,
+     "name": "First metatarsal bone",
+     "side": "right"
+    },
+    {
+     "id": 87,
+     "name": "Fifth metatarsal bone",
+     "side": "right"
+    },
+    {
+     "id": 88,
+     "name": "Second metatarsal bone",
+     "side": "right"
+    },
+    {
+     "id": 89,
+     "name": "Third metatarsal bone",
+     "side": "right"
+    },
+    {
+     "id": 90,
+     "name": "Fourth metatarsal bone",
+     "side": "right"
+    },
+    {
+     "id": 91,
+     "name": "Distal phalanx of fifth finger of foot",
+     "side": "right"
+    },
+    {
+     "id": 92,
+     "name": "Distal phalanx of first finger of foot",
+     "side": "right"
+    },
+    {
+     "id": 93,
+     "name": "Distal phalanx of fourth finger of foot",
+     "side": "right"
+    },
+    {
+     "id": 94,
+     "name": "Distal phalanx of second finger of foot",
+     "side": "right"
+    },
+    {
+     "id": 95,
+     "name": "Distal phalanx of third finger of foot",
+     "side": "right"
+    },
+    {
+     "id": 96,
+     "name": "Middle phalanx of second finger of foot",
+     "side": "right"
+    },
+    {
+     "id": 97,
+     "name": "Middle phalanx of third finger of foot",
+     "side": "right"
+    },
+    {
+     "id": 98,
+     "name": "Middle phalanx of fourth finger of foot",
+     "side": "right"
+    },
+    {
+     "id": 99,
+     "name": "Middle phalanx of fifth finger of foot",
+     "side": "right"
+    },
+    {
+     "id": 100,
+     "name": "Proximal phalanx of first finger of foot",
+     "side": "right"
+    },
+    {
+     "id": 101,
+     "name": "Proximal phalanx of second finger of foot",
+     "side": "right"
+    },
+    {
+     "id": 102,
+     "name": "Proximal phalanx of third finger of foot",
+     "side": "right"
+    },
+    {
+     "id": 103,
+     "name": "Proximal phalanx of fourth finger of foot",
+     "side": "right"
+    },
+    {
+     "id": 104,
+     "name": "Proximal phalanx of fifth finger of foot",
+     "side": "right"
+    },
+    {
+     "id": 105,
+     "name": "Sesamoid bones of foot",
+     "side": "right"
+    },
+    {
+     "id": 106,
+     "name": "Distal phalanx of first finger of hand",
+     "side": "right"
+    },
+    {
+     "id": 107,
+     "name": "Distal phalanx of second finger of hand",
+     "side": "right"
+    },
+    {
+     "id": 108,
+     "name": "Distal phalanx of third finger of hand",
+     "side": "right"
+    },
+    {
+     "id": 109,
+     "name": "Distal phalanx of fourth finger of hand",
+     "side": "right"
+    },
+    {
+     "id": 110,
+     "name": "Distal phalanx of fifth finger of hand",
+     "side": "right"
+    },
+    {
+     "id": 111,
+     "name": "Middle phalanx of second finger of hand",
+     "side": "right"
+    },
+    {
+     "id": 112,
+     "name": "Middle phalanx of third finger of hand",
+     "side": "right"
+    },
+    {
+     "id": 113,
+     "name": "Middle phalanx of fourth finger of hand",
+     "side": "right"
+    },
+    {
+     "id": 114,
+     "name": "Middle phalanx of fifth finger of hand",
+     "side": "right"
+    },
+    {
+     "id": 115,
+     "name": "Proximal phalanx of first finger of hand",
+     "side": "right"
+    },
+    {
+     "id": 116,
+     "name": "Proximal phalanx of second finger of hand",
+     "side": "right"
+    },
+    {
+     "id": 117,
+     "name": "Proximal phalanx of third finger of hand",
+     "side": "right"
+    },
+    {
+     "id": 118,
+     "name": "Proximal phalanx of fourth finger of hand",
+     "side": "right"
+    },
+    {
+     "id": 119,
+     "name": "Proximal phalanx of fifth finger of hand",
+     "side": "right"
+    },
+    {
+     "id": 120,
+     "name": "First metacarpal bone",
+     "side": "right"
+    },
+    {
+     "id": 121,
+     "name": "Second metacarpal bone",
+     "side": "right"
+    },
+    {
+     "id": 122,
+     "name": "Third metacarpal bone",
+     "side": "right"
+    },
+    {
+     "id": 123,
+     "name": "Fourth metacarpal bone",
+     "side": "right"
+    },
+    {
+     "id": 124,
+     "name": "Fifth metacarpal bone",
+     "side": "right"
+    },
+    {
+     "id": 125,
+     "name": "Capitate bone",
+     "side": "right"
+    },
+    {
+     "id": 126,
+     "name": "Hamate bone",
+     "side": "right"
+    },
+    {
+     "id": 127,
+     "name": "Lunate bone",
+     "side": "right"
+    },
+    {
+     "id": 128,
+     "name": "Pisiform bone",
+     "side": "right"
+    },
+    {
+     "id": 129,
+     "name": "Scaphoid bone",
+     "side": "right"
+    },
+    {
+     "id": 130,
+     "name": "Trapezium bone",
+     "side": "right"
+    },
+    {
+     "id": 131,
+     "name": "Trapezoid bone",
+     "side": "right"
+    },
+    {
+     "id": 132,
+     "name": "Triquetrum bone",
+     "side": "right"
+    },
+    {
+     "id": 133,
+     "name": "Axis (C2)",
+     "side": "center"
+    },
+    {
+     "id": 134,
+     "name": "Scapula",
+     "side": "right"
+    },
+    {
+     "id": 135,
+     "name": "Radius",
+     "side": "right"
+    },
+    {
+     "id": 136,
+     "name": "Ulna",
+     "side": "right"
+    },
+    {
+     "id": 137,
+     "name": "Femur",
+     "side": "right"
+    },
+    {
+     "id": 138,
+     "name": "Hip bone",
+     "side": "right"
+    },
+    {
+     "id": 139,
+     "name": "Tibia",
+     "side": "right"
+    },
+    {
+     "id": 140,
+     "name": "Fibula",
+     "side": "right"
+    },
+    {
+     "id": 141,
+     "name": "Sacrum",
+     "side": "center"
+    },
+    {
+     "id": 142,
+     "name": "Temporal bone",
+     "side": "left"
+    },
+    {
+     "id": 143,
+     "name": "Inferior nasal concha bone",
+     "side": "left"
+    },
+    {
+     "id": 144,
+     "name": "Lacrimal bone",
+     "side": "left"
+    },
+    {
+     "id": 145,
+     "name": "Nasal bone",
+     "side": "left"
+    },
+    {
+     "id": 146,
+     "name": "Vomer",
+     "side": "center"
+    },
+    {
+     "id": 147,
+     "name": "Maxilla",
+     "side": "left"
+    },
+    {
+     "id": 148,
+     "name": "Palatine bone",
+     "side": "left"
+    },
+    {
+     "id": 149,
+     "name": "Zygomatic bone",
+     "side": "left"
+    },
+    {
+     "id": 150,
+     "name": "Malleus",
+     "side": "left"
+    },
+    {
+     "id": 151,
+     "name": "Incus",
+     "side": "left"
+    },
+    {
+     "id": 152,
+     "name": "Stapes",
+     "side": "left"
+    },
+    {
+     "id": 153,
+     "name": "Major alar cartilage",
+     "side": "left"
+    },
+    {
+     "id": 154,
+     "name": "Lateral process of nasal septal cartilage",
+     "side": "left"
+    },
+    {
+     "id": 155,
+     "name": "Arytenoid cartilage",
+     "side": "left"
+    },
+    {
+     "id": 156,
+     "name": "Corniculate cartilage",
+     "side": "left"
+    },
+    {
+     "id": 157,
+     "name": "Fifth rib",
+     "side": "left"
+    },
+    {
+     "id": 158,
+     "name": "First rib",
+     "side": "left"
+    },
+    {
+     "id": 159,
+     "name": "Fourth rib",
+     "side": "left"
+    },
+    {
+     "id": 160,
+     "name": "Second rib",
+     "side": "left"
+    },
+    {
+     "id": 161,
+     "name": "Seventh rib",
+     "side": "left"
+    },
+    {
+     "id": 162,
+     "name": "Sixth rib",
+     "side": "left"
+    },
+    {
+     "id": 163,
+     "name": "Third rib",
+     "side": "left"
+    },
+    {
+     "id": 164,
+     "name": "Eleventh rib",
+     "side": "left"
+    },
+    {
+     "id": 165,
+     "name": "Twelfth rib",
+     "side": "left"
+    },
+    {
+     "id": 166,
+     "name": "Ninth rib",
+     "side": "left"
+    },
+    {
+     "id": 167,
+     "name": "Tenth rib",
+     "side": "left"
+    },
+    {
+     "id": 168,
+     "name": "Costal cartilage of first rib",
+     "side": "left"
+    },
+    {
+     "id": 169,
+     "name": "Costal cartilage of second rib",
+     "side": "left"
+    },
+    {
+     "id": 170,
+     "name": "Costal cartilage of third rib",
+     "side": "left"
+    },
+    {
+     "id": 171,
+     "name": "Costal cartilage of fourth rib",
+     "side": "left"
+    },
+    {
+     "id": 172,
+     "name": "Costal cartilage of fifth rib",
+     "side": "left"
+    },
+    {
+     "id": 173,
+     "name": "Costal cartilage of sixth rib",
+     "side": "left"
+    },
+    {
+     "id": 174,
+     "name": "Costal cartilage of seventh rib",
+     "side": "left"
+    },
+    {
+     "id": 175,
+     "name": "Costal cartilage of eighth rib",
+     "side": "left"
+    },
+    {
+     "id": 176,
+     "name": "Costal cartilage of tenth rib",
+     "side": "left"
+    },
+    {
+     "id": 177,
+     "name": "Costal cartilage of ninth rib",
+     "side": "left"
+    },
+    {
+     "id": 178,
+     "name": "Clavicle",
+     "side": "left"
+    },
+    {
+     "id": 179,
+     "name": "Humerus",
+     "side": "left"
+    },
+    {
+     "id": 180,
+     "name": "Patella",
+     "side": "left"
+    },
+    {
+     "id": 181,
+     "name": "Talus",
+     "side": "left"
+    },
+    {
+     "id": 182,
+     "name": "Calcaneus",
+     "side": "left"
+    },
+    {
+     "id": 183,
+     "name": "Navicular bone",
+     "side": "left"
+    },
+    {
+     "id": 184,
+     "name": "Cuboid bone",
+     "side": "left"
+    },
+    {
+     "id": 185,
+     "name": "Intermediate cuneiform bone",
+     "side": "left"
+    },
+    {
+     "id": 186,
+     "name": "Lateral cuneiform bone",
+     "side": "left"
+    },
+    {
+     "id": 187,
+     "name": "Medial cuneiform bone",
+     "side": "left"
+    },
+    {
+     "id": 188,
+     "name": "First metatarsal bone",
+     "side": "left"
+    },
+    {
+     "id": 189,
+     "name": "Fifth metatarsal bone",
+     "side": "left"
+    },
+    {
+     "id": 190,
+     "name": "Second metatarsal bone",
+     "side": "left"
+    },
+    {
+     "id": 191,
+     "name": "Third metatarsal bone",
+     "side": "left"
+    },
+    {
+     "id": 192,
+     "name": "Fourth metatarsal bone",
+     "side": "left"
+    },
+    {
+     "id": 193,
+     "name": "Distal phalanx of fifth finger of foot",
+     "side": "left"
+    },
+    {
+     "id": 194,
+     "name": "Distal phalanx of first finger of foot",
+     "side": "left"
+    },
+    {
+     "id": 195,
+     "name": "Distal phalanx of fourth finger of foot",
+     "side": "left"
+    },
+    {
+     "id": 196,
+     "name": "Distal phalanx of second finger of foot",
+     "side": "left"
+    },
+    {
+     "id": 197,
+     "name": "Distal phalanx of third finger of foot",
+     "side": "left"
+    },
+    {
+     "id": 198,
+     "name": "Middle phalanx of second finger of foot",
+     "side": "left"
+    },
+    {
+     "id": 199,
+     "name": "Middle phalanx of third finger of foot",
+     "side": "left"
+    },
+    {
+     "id": 200,
+     "name": "Middle phalanx of fourth finger of foot",
+     "side": "left"
+    },
+    {
+     "id": 201,
+     "name": "Middle phalanx of fifth finger of foot",
+     "side": "left"
+    },
+    {
+     "id": 202,
+     "name": "Proximal phalanx of first finger of foot",
+     "side": "left"
+    },
+    {
+     "id": 203,
+     "name": "Proximal phalanx of second finger of foot",
+     "side": "left"
+    },
+    {
+     "id": 204,
+     "name": "Proximal phalanx of third finger of foot",
+     "side": "left"
+    },
+    {
+     "id": 205,
+     "name": "Proximal phalanx of fourth finger of foot",
+     "side": "left"
+    },
+    {
+     "id": 206,
+     "name": "Proximal phalanx of fifth finger of foot",
+     "side": "left"
+    },
+    {
+     "id": 207,
+     "name": "Sesamoid bones of foot",
+     "side": "left"
+    },
+    {
+     "id": 208,
+     "name": "Distal phalanx of first finger of hand",
+     "side": "left"
+    },
+    {
+     "id": 209,
+     "name": "Distal phalanx of second finger of hand",
+     "side": "left"
+    },
+    {
+     "id": 210,
+     "name": "Distal phalanx of third finger of hand",
+     "side": "left"
+    },
+    {
+     "id": 211,
+     "name": "Distal phalanx of fourth finger of hand",
+     "side": "left"
+    },
+    {
+     "id": 212,
+     "name": "Distal phalanx of fifth finger of hand",
+     "side": "left"
+    },
+    {
+     "id": 213,
+     "name": "Middle phalanx of second finger of hand",
+     "side": "left"
+    },
+    {
+     "id": 214,
+     "name": "Middle phalanx of third finger of hand",
+     "side": "left"
+    },
+    {
+     "id": 215,
+     "name": "Middle phalanx of fourth finger of hand",
+     "side": "left"
+    },
+    {
+     "id": 216,
+     "name": "Middle phalanx of fifth finger of hand",
+     "side": "left"
+    },
+    {
+     "id": 217,
+     "name": "Proximal phalanx of first finger of hand",
+     "side": "left"
+    },
+    {
+     "id": 218,
+     "name": "Proximal phalanx of second finger of hand",
+     "side": "left"
+    },
+    {
+     "id": 219,
+     "name": "Proximal phalanx of third finger of hand",
+     "side": "left"
+    },
+    {
+     "id": 220,
+     "name": "Proximal phalanx of fourth finger of hand",
+     "side": "left"
+    },
+    {
+     "id": 221,
+     "name": "Proximal phalanx of fifth finger of hand",
+     "side": "left"
+    },
+    {
+     "id": 222,
+     "name": "First metacarpal bone",
+     "side": "left"
+    },
+    {
+     "id": 223,
+     "name": "Second metacarpal bone",
+     "side": "left"
+    },
+    {
+     "id": 224,
+     "name": "Third metacarpal bone",
+     "side": "left"
+    },
+    {
+     "id": 225,
+     "name": "Fourth metacarpal bone",
+     "side": "left"
+    },
+    {
+     "id": 226,
+     "name": "Fifth metacarpal bone",
+     "side": "left"
+    },
+    {
+     "id": 227,
+     "name": "Capitate bone",
+     "side": "left"
+    },
+    {
+     "id": 228,
+     "name": "Hamate bone",
+     "side": "left"
+    },
+    {
+     "id": 229,
+     "name": "Lunate bone",
+     "side": "left"
+    },
+    {
+     "id": 230,
+     "name": "Pisiform bone",
+     "side": "left"
+    },
+    {
+     "id": 231,
+     "name": "Scaphoid bone",
+     "side": "left"
+    },
+    {
+     "id": 232,
+     "name": "Trapezium bone",
+     "side": "left"
+    },
+    {
+     "id": 233,
+     "name": "Trapezoid bone",
+     "side": "left"
+    },
+    {
+     "id": 234,
+     "name": "Triquetrum bone",
+     "side": "left"
+    },
+    {
+     "id": 235,
+     "name": "Scapula",
+     "side": "left"
+    },
+    {
+     "id": 236,
+     "name": "Radius",
+     "side": "left"
+    },
+    {
+     "id": 237,
+     "name": "Ulna",
+     "side": "left"
+    },
+    {
+     "id": 238,
+     "name": "Femur",
+     "side": "left"
+    },
+    {
+     "id": 239,
+     "name": "Hip bone",
+     "side": "left"
+    },
+    {
+     "id": 240,
+     "name": "Tibia",
+     "side": "left"
+    },
+    {
+     "id": 241,
+     "name": "Fibula",
+     "side": "left"
+    },
+    {
+     "id": 242,
+     "name": "Posterior cells of ethmoid bone",
+     "side": "left"
+    },
+    {
+     "id": 243,
+     "name": "Middle cells of ethmoid bone",
+     "side": "left"
+    },
+    {
+     "id": 244,
+     "name": "Anterior cells of ethmoid bone",
+     "side": "left"
+    },
+    {
+     "id": 245,
+     "name": "Posterior cells of ethmoid bone",
+     "side": "right"
+    },
+    {
+     "id": 246,
+     "name": "Middle cells of ethmoid bone",
+     "side": "right"
+    },
+    {
+     "id": 247,
+     "name": "Anterior cells of ethmoid bone",
+     "side": "right"
+    },
+    {
+     "id": 248,
+     "name": "Eighth rib",
+     "side": "left"
+    }
+   ],
+   "triangles": 29864,
+   "ranges": [
+    [
+     0,
+     29864
+    ]
+   ]
+  },
+  "joint": {
+   "name": "Joint, ligament or disc",
+   "parts": [
+    {
+     "id": 249,
+     "name": "Stylomandibular ligament",
+     "side": "right"
+    },
+    {
+     "id": 250,
+     "name": "Stylohyoid ligament",
+     "side": "right"
+    },
+    {
+     "id": 251,
+     "name": "Pterygospinous ligament",
+     "side": "right"
+    },
+    {
+     "id": 252,
+     "name": "Sphenomandibular ligament",
+     "side": "right"
+    },
+    {
+     "id": 253,
+     "name": "Stylomandibular ligament",
+     "side": "left"
+    },
+    {
+     "id": 254,
+     "name": "Stylohyoid ligament",
+     "side": "left"
+    },
+    {
+     "id": 255,
+     "name": "Pterygospinous ligament",
+     "side": "left"
+    },
+    {
+     "id": 256,
+     "name": "Sphenomandibular ligament",
+     "side": "left"
+    },
+    {
+     "id": 257,
+     "name": "Articular capsule of temporomandibular joint",
+     "side": "right"
+    },
+    {
+     "id": 258,
+     "name": "Lateral temporomandibular ligament",
+     "side": "left"
+    },
+    {
+     "id": 259,
+     "name": "Articular disc of temporomandibular joint",
+     "side": "right"
+    },
+    {
+     "id": 260,
+     "name": "Articular capsule of temporomandibular joint",
+     "side": "left"
+    },
+    {
+     "id": 261,
+     "name": "Lateral temporomandibular ligament",
+     "side": "right"
+    },
+    {
+     "id": 262,
+     "name": "Articular disc of temporomandibular joint",
+     "side": "left"
+    },
+    {
+     "id": 263,
+     "name": "Lateral thyrohyoid ligament",
+     "side": "right"
+    },
+    {
+     "id": 264,
+     "name": "Lateral thyrohyoid ligament",
+     "side": "left"
+    },
+    {
+     "id": 265,
+     "name": "Median thyrohyoid ligament",
+     "side": "center"
+    },
+    {
+     "id": 266,
+     "name": "Quadrangular membrane",
+     "side": "right"
+    },
+    {
+     "id": 267,
+     "name": "Quadrangular membrane",
+     "side": "left"
+    },
+    {
+     "id": 268,
+     "name": "Median cricothyroid ligament",
+     "side": "center"
+    },
+    {
+     "id": 269,
+     "name": "Cricopharyngeal ligament",
+     "side": "right"
+    },
+    {
+     "id": 270,
+     "name": "Cricopharyngeal ligament",
+     "side": "left"
+    },
+    {
+     "id": 271,
+     "name": "Supraspinous ligament",
+     "side": "center"
+    },
+    {
+     "id": 272,
+     "name": "Interspinous ligaments",
+     "side": "center"
+    },
+    {
+     "id": 273,
+     "name": "Anterior longitudinal ligament",
+     "side": "center"
+    },
+    {
+     "id": 274,
+     "name": "Posterior longitudinal ligament",
+     "side": "center"
+    },
+    {
+     "id": 275,
+     "name": "Nuchal ligament",
+     "side": "center"
+    },
+    {
+     "id": 276,
+     "name": "Ligamenta flava",
+     "side": "center"
+    },
+    {
+     "id": 277,
+     "name": "Intercornual ligament",
+     "side": "right"
+    },
+    {
+     "id": 278,
+     "name": "Intercornual ligament",
+     "side": "left"
+    },
+    {
+     "id": 279,
+     "name": "Intervertebral disc C2-C3",
+     "side": "center"
+    },
+    {
+     "id": 280,
+     "name": "Intervertebral disc C3-C4",
+     "side": "center"
+    },
+    {
+     "id": 281,
+     "name": "Intervertebral disc C4-C5",
+     "side": "center"
+    },
+    {
+     "id": 282,
+     "name": "Intervertebral disc C5-C6",
+     "side": "center"
+    },
+    {
+     "id": 283,
+     "name": "Intervertebral disc C6-C7",
+     "side": "center"
+    },
+    {
+     "id": 284,
+     "name": "Intervertebral disc C7-T1",
+     "side": "center"
+    },
+    {
+     "id": 285,
+     "name": "Intervertebral disc L1-L2",
+     "side": "center"
+    },
+    {
+     "id": 286,
+     "name": "Intervertebral disc L2-L3",
+     "side": "center"
+    },
+    {
+     "id": 287,
+     "name": "Intervertebral disc L3-L4",
+     "side": "center"
+    },
+    {
+     "id": 288,
+     "name": "Intervertebral disc L4-L5",
+     "side": "center"
+    },
+    {
+     "id": 289,
+     "name": "Intervertebral disc L5-S1",
+     "side": "center"
+    },
+    {
+     "id": 290,
+     "name": "Intervertebral disc T1-T2",
+     "side": "center"
+    },
+    {
+     "id": 291,
+     "name": "Intervertebral disc T10-T11",
+     "side": "center"
+    },
+    {
+     "id": 292,
+     "name": "Intervertebral disc T11-T12",
+     "side": "center"
+    },
+    {
+     "id": 293,
+     "name": "Intervertebral disc T12-L1",
+     "side": "center"
+    },
+    {
+     "id": 294,
+     "name": "Intervertebral disc T2-T3",
+     "side": "center"
+    },
+    {
+     "id": 295,
+     "name": "Intervertebral disc T3-T4",
+     "side": "center"
+    },
+    {
+     "id": 296,
+     "name": "Intervertebral disc T4-T5",
+     "side": "center"
+    },
+    {
+     "id": 297,
+     "name": "Intervertebral disc T5-T6",
+     "side": "center"
+    },
+    {
+     "id": 298,
+     "name": "Intervertebral disc T6-T7",
+     "side": "center"
+    },
+    {
+     "id": 299,
+     "name": "Intervertebral disc T7-T8",
+     "side": "center"
+    },
+    {
+     "id": 300,
+     "name": "Intervertebral disc T8-T9",
+     "side": "center"
+    },
+    {
+     "id": 301,
+     "name": "Intervertebral disc T9-T10",
+     "side": "center"
+    },
+    {
+     "id": 302,
+     "name": "Nucleus pulposus L5-S1",
+     "side": "center"
+    },
+    {
+     "id": 303,
+     "name": "Nucleus pulposus L4-L5",
+     "side": "center"
+    },
+    {
+     "id": 304,
+     "name": "Nucleus pulposus L3-L4",
+     "side": "center"
+    },
+    {
+     "id": 305,
+     "name": "Nucleus pulposus L2-L3",
+     "side": "center"
+    },
+    {
+     "id": 306,
+     "name": "Nucleus pulposus L1-L2",
+     "side": "center"
+    },
+    {
+     "id": 307,
+     "name": "Nucleus pulposus T12-L1",
+     "side": "center"
+    },
+    {
+     "id": 308,
+     "name": "Nucleus pulposus T11-T12",
+     "side": "center"
+    },
+    {
+     "id": 309,
+     "name": "Nucleus pulposus T10-T11",
+     "side": "center"
+    },
+    {
+     "id": 310,
+     "name": "Nucleus pulposus T9-T10",
+     "side": "center"
+    },
+    {
+     "id": 311,
+     "name": "Nucleus pulposus T8-T9",
+     "side": "center"
+    },
+    {
+     "id": 312,
+     "name": "Nucleus pulposus T7-T8",
+     "side": "center"
+    },
+    {
+     "id": 313,
+     "name": "Nucleus pulposus T6-T7",
+     "side": "center"
+    },
+    {
+     "id": 314,
+     "name": "Nucleus pulposus T5-T6",
+     "side": "center"
+    },
+    {
+     "id": 315,
+     "name": "Nucleus pulposus T4-T5",
+     "side": "center"
+    },
+    {
+     "id": 316,
+     "name": "Nucleus pulposus T3-T4",
+     "side": "center"
+    },
+    {
+     "id": 317,
+     "name": "Nucleus pulposus T2-T3",
+     "side": "center"
+    },
+    {
+     "id": 318,
+     "name": "Nucleus pulposus T1-T2",
+     "side": "center"
+    },
+    {
+     "id": 319,
+     "name": "Nucleus pulposus C7-T1",
+     "side": "center"
+    },
+    {
+     "id": 320,
+     "name": "Nucleus pulposus C6-C7",
+     "side": "center"
+    },
+    {
+     "id": 321,
+     "name": "Nucleus pulposus C5-C6",
+     "side": "center"
+    },
+    {
+     "id": 322,
+     "name": "Nucleus pulposus C4-C5",
+     "side": "center"
+    },
+    {
+     "id": 323,
+     "name": "Nucleus pulposus C3-C4",
+     "side": "center"
+    },
+    {
+     "id": 324,
+     "name": "Nucleus pulposus C2-C3",
+     "side": "center"
+    },
+    {
+     "id": 325,
+     "name": "Sacrococcygeal symphysis",
+     "side": "center"
+    },
+    {
+     "id": 326,
+     "name": "External intercostal membrane",
+     "side": "right"
+    },
+    {
+     "id": 327,
+     "name": "Internal intercostal membrane",
+     "side": "right"
+    },
+    {
+     "id": 328,
+     "name": "External intercostal membrane",
+     "side": "left"
+    },
+    {
+     "id": 329,
+     "name": "Internal intercostal membrane",
+     "side": "left"
+    },
+    {
+     "id": 330,
+     "name": "Intra-articular ligament of head of rib",
+     "side": "right"
+    },
+    {
+     "id": 331,
+     "name": "Intra-articular ligament of head of rib",
+     "side": "center"
+    },
+    {
+     "id": 332,
+     "name": "Radiate ligament of head of rib",
+     "side": "left"
+    },
+    {
+     "id": 333,
+     "name": "Radiate ligament of head of rib",
+     "side": "right"
+    },
+    {
+     "id": 334,
+     "name": "Costotransverse ligament",
+     "side": "right"
+    },
+    {
+     "id": 335,
+     "name": "Costotransverse ligament",
+     "side": "left"
+    },
+    {
+     "id": 336,
+     "name": "Coraco-acromial ligament",
+     "side": "right"
+    },
+    {
+     "id": 337,
+     "name": "Superior transverse scapular ligament",
+     "side": "right"
+    },
+    {
+     "id": 338,
+     "name": "Inferior transverse scapular ligament",
+     "side": "right"
+    },
+    {
+     "id": 339,
+     "name": "Coraco-acromial ligament",
+     "side": "left"
+    },
+    {
+     "id": 340,
+     "name": "Superior transverse scapular ligament",
+     "side": "left"
+    },
+    {
+     "id": 341,
+     "name": "Inferior transverse scapular ligament",
+     "side": "left"
+    },
+    {
+     "id": 342,
+     "name": "Trapezoid ligament",
+     "side": "right"
+    },
+    {
+     "id": 343,
+     "name": "Conoid ligament",
+     "side": "right"
+    },
+    {
+     "id": 344,
+     "name": "Trapezoid ligament",
+     "side": "left"
+    },
+    {
+     "id": 345,
+     "name": "Conoid ligament",
+     "side": "left"
+    },
+    {
+     "id": 346,
+     "name": "Articular capsule of acromioclavicular joint",
+     "side": "right"
+    },
+    {
+     "id": 347,
+     "name": "Acromioclavicular ligament",
+     "side": "right"
+    },
+    {
+     "id": 348,
+     "name": "Articular disc of acromioclavicular joint",
+     "side": "right"
+    },
+    {
+     "id": 349,
+     "name": "Articular capsule of acromioclavicular joint",
+     "side": "left"
+    },
+    {
+     "id": 350,
+     "name": "Acromioclavicular ligament",
+     "side": "left"
+    },
+    {
+     "id": 351,
+     "name": "Articular disc of acromioclavicular joint",
+     "side": "left"
+    },
+    {
+     "id": 352,
+     "name": "Articular capsule of sternoclavicular joint",
+     "side": "right"
+    },
+    {
+     "id": 353,
+     "name": "Articular disc of sternoclavicular joint",
+     "side": "right"
+    },
+    {
+     "id": 354,
+     "name": "Anterior sternoclavicular ligament",
+     "side": "right"
+    },
+    {
+     "id": 355,
+     "name": "Costoclavicular ligament",
+     "side": "right"
+    },
+    {
+     "id": 356,
+     "name": "Interclavicular ligament",
+     "side": "right"
+    },
+    {
+     "id": 357,
+     "name": "Posterior sternoclavicular ligament",
+     "side": "right"
+    },
+    {
+     "id": 358,
+     "name": "Articular capsule of sternoclavicular joint",
+     "side": "left"
+    },
+    {
+     "id": 359,
+     "name": "Articular disc of sternoclavicular joint",
+     "side": "left"
+    },
+    {
+     "id": 360,
+     "name": "Anterior sternoclavicular ligament",
+     "side": "left"
+    },
+    {
+     "id": 361,
+     "name": "Costoclavicular ligament",
+     "side": "left"
+    },
+    {
+     "id": 362,
+     "name": "Interclavicular ligament",
+     "side": "left"
+    },
+    {
+     "id": 363,
+     "name": "Posterior sternoclavicular ligament",
+     "side": "left"
+    },
+    {
+     "id": 364,
+     "name": "Oblique cord",
+     "side": "right"
+    },
+    {
+     "id": 365,
+     "name": "Oblique cord",
+     "side": "left"
+    },
+    {
+     "id": 366,
+     "name": "Superior glenohumeral ligament",
+     "side": "right"
+    },
+    {
+     "id": 367,
+     "name": "Middle glenohumeral ligament",
+     "side": "right"
+    },
+    {
+     "id": 368,
+     "name": "Inferior glenohumeral ligament",
+     "side": "right"
+    },
+    {
+     "id": 369,
+     "name": "Superior glenohumeral ligament",
+     "side": "left"
+    },
+    {
+     "id": 370,
+     "name": "Middle glenohumeral ligament",
+     "side": "left"
+    },
+    {
+     "id": 371,
+     "name": "Inferior glenohumeral ligament",
+     "side": "left"
+    },
+    {
+     "id": 372,
+     "name": "Articular capsule of glenohumeral joint",
+     "side": "right"
+    },
+    {
+     "id": 373,
+     "name": "Glenoid labrum",
+     "side": "right"
+    },
+    {
+     "id": 374,
+     "name": "Coracohumeral ligament",
+     "side": "right"
+    },
+    {
+     "id": 375,
+     "name": "Transverse humeral ligament",
+     "side": "right"
+    },
+    {
+     "id": 376,
+     "name": "Articular capsule of glenohumeral joint",
+     "side": "left"
+    },
+    {
+     "id": 377,
+     "name": "Glenoid labrum",
+     "side": "left"
+    },
+    {
+     "id": 378,
+     "name": "Coracohumeral ligament",
+     "side": "left"
+    },
+    {
+     "id": 379,
+     "name": "Transverse humeral ligament",
+     "side": "left"
+    },
+    {
+     "id": 380,
+     "name": "Articular capsule of elbow joint",
+     "side": "right"
+    },
+    {
+     "id": 381,
+     "name": "Radial collateral ligament",
+     "side": "right"
+    },
+    {
+     "id": 382,
+     "name": "Ulnar collateral ligament",
+     "side": "right"
+    },
+    {
+     "id": 383,
+     "name": "Annular ligament of radius",
+     "side": "right"
+    },
+    {
+     "id": 384,
+     "name": "Quadrate ligament",
+     "side": "right"
+    },
+    {
+     "id": 385,
+     "name": "Articular capsule of elbow joint",
+     "side": "left"
+    },
+    {
+     "id": 386,
+     "name": "Radial collateral ligament",
+     "side": "left"
+    },
+    {
+     "id": 387,
+     "name": "Ulnar collateral ligament",
+     "side": "left"
+    },
+    {
+     "id": 388,
+     "name": "Annular ligament of radius",
+     "side": "left"
+    },
+    {
+     "id": 389,
+     "name": "Quadrate ligament",
+     "side": "left"
+    },
+    {
+     "id": 390,
+     "name": "Articular disc of distal radio-ulnar joint",
+     "side": "right"
+    },
+    {
+     "id": 391,
+     "name": "Palmar radio-ulnar ligament",
+     "side": "right"
+    },
+    {
+     "id": 392,
+     "name": "Dorsal radio-ulnar ligament",
+     "side": "right"
+    },
+    {
+     "id": 393,
+     "name": "Articular disc of distal radio-ulnar joint",
+     "side": "left"
+    },
+    {
+     "id": 394,
+     "name": "Palmar radio-ulnar ligament",
+     "side": "left"
+    },
+    {
+     "id": 395,
+     "name": "Dorsal radio-ulnar ligament",
+     "side": "left"
+    },
+    {
+     "id": 396,
+     "name": "Dorsal scaphotriquetral ligament",
+     "side": "right"
+    },
+    {
+     "id": 397,
+     "name": "Dorsal intercarpal ligaments",
+     "side": "right"
+    },
+    {
+     "id": 398,
+     "name": "Dorsal scaphotriquetral ligament",
+     "side": "left"
+    },
+    {
+     "id": 399,
+     "name": "Dorsal intercarpal ligaments",
+     "side": "left"
+    },
+    {
+     "id": 400,
+     "name": "Scaphotrapeziotrapezoidal ligament",
+     "side": "right"
+    },
+    {
+     "id": 401,
+     "name": "Scaphocapitate ligament",
+     "side": "right"
+    },
+    {
+     "id": 402,
+     "name": "Palmar scaphotriquetral ligament",
+     "side": "right"
+    },
+    {
+     "id": 403,
+     "name": "Triquetrocapitate ligament",
+     "side": "right"
+    },
+    {
+     "id": 404,
+     "name": "Triquetrohamate ligament",
+     "side": "right"
+    },
+    {
+     "id": 405,
+     "name": "Pisotriquetral ligament",
+     "side": "right"
+    },
+    {
+     "id": 406,
+     "name": "Palmar capitohamate ligament",
+     "side": "right"
+    },
+    {
+     "id": 407,
+     "name": "Palmar trapezoideocapitate ligament",
+     "side": "right"
+    },
+    {
+     "id": 408,
+     "name": "Palmar lunotriquetral ligament",
+     "side": "right"
+    },
+    {
+     "id": 409,
+     "name": "Scaphotrapeziotrapezoidal ligament",
+     "side": "left"
+    },
+    {
+     "id": 410,
+     "name": "Scaphocapitate ligament",
+     "side": "left"
+    },
+    {
+     "id": 411,
+     "name": "Palmar scaphotriquetral ligament",
+     "side": "left"
+    },
+    {
+     "id": 412,
+     "name": "Triquetrocapitate ligament",
+     "side": "left"
+    },
+    {
+     "id": 413,
+     "name": "Triquetrohamate ligament",
+     "side": "left"
+    },
+    {
+     "id": 414,
+     "name": "Pisotriquetral ligament",
+     "side": "left"
+    },
+    {
+     "id": 415,
+     "name": "Palmar capitohamate ligament",
+     "side": "left"
+    },
+    {
+     "id": 416,
+     "name": "Palmar trapezoideocapitate ligament",
+     "side": "left"
+    },
+    {
+     "id": 417,
+     "name": "Palmar lunotriquetral ligament",
+     "side": "left"
+    },
+    {
+     "id": 418,
+     "name": "Scapholunate interosseous ligament",
+     "side": "right"
+    },
+    {
+     "id": 419,
+     "name": "Trapeziotrapezoidal interosseous ligament",
+     "side": "right"
+    },
+    {
+     "id": 420,
+     "name": "Capitohamate interosseous ligament",
+     "side": "right"
+    },
+    {
+     "id": 421,
+     "name": "Trapezoideocapitate interosseous ligament",
+     "side": "right"
+    },
+    {
+     "id": 422,
+     "name": "Lunotriquetral interosseous ligament",
+     "side": "right"
+    },
+    {
+     "id": 423,
+     "name": "Scapholunate interosseous ligament",
+     "side": "left"
+    },
+    {
+     "id": 424,
+     "name": "Trapeziotrapezoidal interosseous ligament",
+     "side": "left"
+    },
+    {
+     "id": 425,
+     "name": "Capitohamate interosseous ligament",
+     "side": "left"
+    },
+    {
+     "id": 426,
+     "name": "Trapezoideocapitate interosseous ligament",
+     "side": "left"
+    },
+    {
+     "id": 427,
+     "name": "Lunotriquetral interosseous ligament",
+     "side": "left"
+    },
+    {
+     "id": 428,
+     "name": "Pisohamate ligament",
+     "side": "right"
+    },
+    {
+     "id": 429,
+     "name": "Pisometacarpal ligament",
+     "side": "right"
+    },
+    {
+     "id": 430,
+     "name": "Pisohamate ligament",
+     "side": "left"
+    },
+    {
+     "id": 431,
+     "name": "Pisometacarpal ligament",
+     "side": "left"
+    },
+    {
+     "id": 432,
+     "name": "Dorsal carpometacarpal ligaments",
+     "side": "right"
+    },
+    {
+     "id": 433,
+     "name": "Palmar carpometacarpal ligaments",
+     "side": "right"
+    },
+    {
+     "id": 434,
+     "name": "Dorsal carpometacarpal ligaments",
+     "side": "left"
+    },
+    {
+     "id": 435,
+     "name": "Palmar carpometacarpal ligaments",
+     "side": "left"
+    },
+    {
+     "id": 436,
+     "name": "Dorsal metacarpal ligaments",
+     "side": "right"
+    },
+    {
+     "id": 437,
+     "name": "Palmar metacarpal ligaments",
+     "side": "right"
+    },
+    {
+     "id": 438,
+     "name": "Interosseous metacarpal ligaments",
+     "side": "right"
+    },
+    {
+     "id": 439,
+     "name": "Dorsal metacarpal ligaments",
+     "side": "left"
+    },
+    {
+     "id": 440,
+     "name": "Palmar metacarpal ligaments",
+     "side": "left"
+    },
+    {
+     "id": 441,
+     "name": "Interosseous metacarpal ligaments",
+     "side": "left"
+    },
+    {
+     "id": 442,
+     "name": "Articular capsules of metacarpophalangeal joints",
+     "side": "right"
+    },
+    {
+     "id": 443,
+     "name": "Collateral metacarpophalangeal ligaments",
+     "side": "right"
+    },
+    {
+     "id": 444,
+     "name": "Deep transverse metacarpal ligament",
+     "side": "right"
+    },
+    {
+     "id": 445,
+     "name": "Articular capsules of metacarpophalangeal joints",
+     "side": "left"
+    },
+    {
+     "id": 446,
+     "name": "Collateral metacarpophalangeal ligaments",
+     "side": "left"
+    },
+    {
+     "id": 447,
+     "name": "Deep transverse metacarpal ligament",
+     "side": "left"
+    },
+    {
+     "id": 448,
+     "name": "Articular capsules of proximal interphalangeal joints",
+     "side": "right"
+    },
+    {
+     "id": 449,
+     "name": "Articular capsules of distal interphalangeal joints",
+     "side": "right"
+    },
+    {
+     "id": 450,
+     "name": "Collateral interphalangeal ligaments of hand",
+     "side": "right"
+    },
+    {
+     "id": 451,
+     "name": "Palmar interphalangeal ligaments",
+     "side": "right"
+    },
+    {
+     "id": 452,
+     "name": "Articular capsules of proximal interphalangeal joints",
+     "side": "left"
+    },
+    {
+     "id": 453,
+     "name": "Articular capsules of distal interphalangeal joints",
+     "side": "left"
+    },
+    {
+     "id": 454,
+     "name": "Collateral interphalangeal ligaments of hand",
+     "side": "left"
+    },
+    {
+     "id": 455,
+     "name": "Palmar interphalangeal ligaments",
+     "side": "left"
+    },
+    {
+     "id": 456,
+     "name": "Articular capsule of radiocarpal joint",
+     "side": "right"
+    },
+    {
+     "id": 457,
+     "name": "Radiocapitate ligament",
+     "side": "right"
+    },
+    {
+     "id": 458,
+     "name": "Radioscaphocapitate ligament",
+     "side": "right"
+    },
+    {
+     "id": 459,
+     "name": "Ulnocapitate ligament",
+     "side": "right"
+    },
+    {
+     "id": 460,
+     "name": "Ulnopisiform ligament",
+     "side": "right"
+    },
+    {
+     "id": 461,
+     "name": "Ulnotriquetral ligament",
+     "side": "right"
+    },
+    {
+     "id": 462,
+     "name": "Ulnolunate ligament",
+     "side": "right"
+    },
+    {
+     "id": 463,
+     "name": "Dorsal radiocarpal ligament",
+     "side": "right"
+    },
+    {
+     "id": 464,
+     "name": "Ulnar collateral ligament of wrist joint",
+     "side": "right"
+    },
+    {
+     "id": 465,
+     "name": "Radial collateral ligament of wrist joint",
+     "side": "right"
+    },
+    {
+     "id": 466,
+     "name": "Dorsal ulnocarpal ligament",
+     "side": "right"
+    },
+    {
+     "id": 467,
+     "name": "Radiate carpal ligament",
+     "side": "right"
+    },
+    {
+     "id": 468,
+     "name": "Articular capsule of radiocarpal joint",
+     "side": "left"
+    },
+    {
+     "id": 469,
+     "name": "Radiocapitate ligament",
+     "side": "left"
+    },
+    {
+     "id": 470,
+     "name": "Radioscaphocapitate ligament",
+     "side": "left"
+    },
+    {
+     "id": 471,
+     "name": "Ulnocapitate ligament",
+     "side": "left"
+    },
+    {
+     "id": 472,
+     "name": "Ulnopisiform ligament",
+     "side": "left"
+    },
+    {
+     "id": 473,
+     "name": "Ulnotriquetral ligament",
+     "side": "left"
+    },
+    {
+     "id": 474,
+     "name": "Ulnolunate ligament",
+     "side": "left"
+    },
+    {
+     "id": 475,
+     "name": "Dorsal radiocarpal ligament",
+     "side": "left"
+    },
+    {
+     "id": 476,
+     "name": "Ulnar collateral ligament of wrist joint",
+     "side": "left"
+    },
+    {
+     "id": 477,
+     "name": "Radial collateral ligament of wrist joint",
+     "side": "left"
+    },
+    {
+     "id": 478,
+     "name": "Dorsal ulnocarpal ligament",
+     "side": "left"
+    },
+    {
+     "id": 479,
+     "name": "Radiate carpal ligament",
+     "side": "left"
+    },
+    {
+     "id": 480,
+     "name": "Obturator membrane",
+     "side": "right"
+    },
+    {
+     "id": 481,
+     "name": "Obturator membrane",
+     "side": "left"
+    },
+    {
+     "id": 482,
+     "name": "Sacrotuberous ligament",
+     "side": "right"
+    },
+    {
+     "id": 483,
+     "name": "Sacrotuberous ligament",
+     "side": "left"
+    },
+    {
+     "id": 484,
+     "name": "Sacrospinous ligament",
+     "side": "right"
+    },
+    {
+     "id": 485,
+     "name": "Iliolumbar ligament",
+     "side": "right"
+    },
+    {
+     "id": 486,
+     "name": "Sacrospinous ligament",
+     "side": "left"
+    },
+    {
+     "id": 487,
+     "name": "Iliolumbar ligament",
+     "side": "left"
+    },
+    {
+     "id": 488,
+     "name": "Pubic symphysis",
+     "side": "center"
+    },
+    {
+     "id": 489,
+     "name": "Interpubic disc",
+     "side": "center"
+    },
+    {
+     "id": 490,
+     "name": "Inferior pubic ligament",
+     "side": "center"
+    },
+    {
+     "id": 491,
+     "name": "Superior pubic ligament",
+     "side": "center"
+    },
+    {
+     "id": 492,
+     "name": "Triradiate cartilage",
+     "side": "right"
+    },
+    {
+     "id": 493,
+     "name": "Triradiate cartilage",
+     "side": "left"
+    },
+    {
+     "id": 494,
+     "name": "Anterior sacro-iliac ligament",
+     "side": "right"
+    },
+    {
+     "id": 495,
+     "name": "Posterior sacro-iliac ligament",
+     "side": "right"
+    },
+    {
+     "id": 496,
+     "name": "Interosseous sacro-iliac ligament",
+     "side": "right"
+    },
+    {
+     "id": 497,
+     "name": "Anterior sacro-iliac ligament",
+     "side": "left"
+    },
+    {
+     "id": 498,
+     "name": "Posterior sacro-iliac ligament",
+     "side": "left"
+    },
+    {
+     "id": 499,
+     "name": "Interosseous sacro-iliac ligament",
+     "side": "left"
+    },
+    {
+     "id": 500,
+     "name": "Anterior tibiofibular ligament",
+     "side": "right"
+    },
+    {
+     "id": 501,
+     "name": "Posterior tibiofibular ligament",
+     "side": "right"
+    },
+    {
+     "id": 502,
+     "name": "Transverse tibiofibular ligament",
+     "side": "right"
+    },
+    {
+     "id": 503,
+     "name": "Anterior tibiofibular ligament",
+     "side": "left"
+    },
+    {
+     "id": 504,
+     "name": "Posterior tibiofibular ligament",
+     "side": "left"
+    },
+    {
+     "id": 505,
+     "name": "Transverse tibiofibular ligament",
+     "side": "left"
+    },
+    {
+     "id": 506,
+     "name": "Interosseous membrane of leg",
+     "side": "left"
+    },
+    {
+     "id": 507,
+     "name": "Interosseous membrane of leg",
+     "side": "right"
+    },
+    {
+     "id": 508,
+     "name": "Transverse part of iliofemoral ligament",
+     "side": "right"
+    },
+    {
+     "id": 509,
+     "name": "Descending part of iliofemoral ligament",
+     "side": "right"
+    },
+    {
+     "id": 510,
+     "name": "Transverse part of iliofemoral ligament",
+     "side": "left"
+    },
+    {
+     "id": 511,
+     "name": "Descending part of iliofemoral ligament",
+     "side": "left"
+    },
+    {
+     "id": 512,
+     "name": "Transverse acetabular ligament",
+     "side": "right"
+    },
+    {
+     "id": 513,
+     "name": "Acetabular labrum",
+     "side": "right"
+    },
+    {
+     "id": 514,
+     "name": "Pubofemoral ligament",
+     "side": "right"
+    },
+    {
+     "id": 515,
+     "name": "Ischiofemoral ligament",
+     "side": "right"
+    },
+    {
+     "id": 516,
+     "name": "Ligament of head of femur",
+     "side": "right"
+    },
+    {
+     "id": 517,
+     "name": "Articular capsule of hip joint",
+     "side": "right"
+    },
+    {
+     "id": 518,
+     "name": "Frenula capsulae",
+     "side": "right"
+    },
+    {
+     "id": 519,
+     "name": "Transverse acetabular ligament",
+     "side": "left"
+    },
+    {
+     "id": 520,
+     "name": "Acetabular labrum",
+     "side": "left"
+    },
+    {
+     "id": 521,
+     "name": "Pubofemoral ligament",
+     "side": "left"
+    },
+    {
+     "id": 522,
+     "name": "Ischiofemoral ligament",
+     "side": "left"
+    },
+    {
+     "id": 523,
+     "name": "Ligament of head of femur",
+     "side": "left"
+    },
+    {
+     "id": 524,
+     "name": "Articular capsule of hip joint",
+     "side": "left"
+    },
+    {
+     "id": 525,
+     "name": "Frenula capsulae",
+     "side": "left"
+    },
+    {
+     "id": 526,
+     "name": "Anterior meniscotibial ligament (Medial meniscus)",
+     "side": "right"
+    },
+    {
+     "id": 527,
+     "name": "Posterior meniscotibial ligament (Medial meniscus)",
+     "side": "right"
+    },
+    {
+     "id": 528,
+     "name": "Anterior meniscotibial ligament (Medial meniscus)",
+     "side": "left"
+    },
+    {
+     "id": 529,
+     "name": "Posterior meniscotibial ligament (Medial meniscus)",
+     "side": "left"
+    },
+    {
+     "id": 530,
+     "name": "Medial meniscus",
+     "side": "right"
+    },
+    {
+     "id": 531,
+     "name": "Anterior meniscotibial ligament (Lateral meniscus)",
+     "side": "right"
+    },
+    {
+     "id": 532,
+     "name": "Posterior meniscotibial ligament (Lateral meniscus)",
+     "side": "right"
+    },
+    {
+     "id": 533,
+     "name": "Medial meniscus",
+     "side": "left"
+    },
+    {
+     "id": 534,
+     "name": "Anterior meniscotibial ligament (Lateral meniscus)",
+     "side": "left"
+    },
+    {
+     "id": 535,
+     "name": "Posterior meniscotibial ligament (Lateral meniscus)",
+     "side": "left"
+    },
+    {
+     "id": 536,
+     "name": "Superficial part of tibial collateral ligament",
+     "side": "right"
+    },
+    {
+     "id": 537,
+     "name": "Deep part of tibial collateral ligament",
+     "side": "right"
+    },
+    {
+     "id": 538,
+     "name": "Superficial part of tibial collateral ligament",
+     "side": "left"
+    },
+    {
+     "id": 539,
+     "name": "Deep part of tibial collateral ligament",
+     "side": "left"
+    },
+    {
+     "id": 540,
+     "name": "Lateral meniscus",
+     "side": "right"
+    },
+    {
+     "id": 541,
+     "name": "Articular capsule of knee joint",
+     "side": "right"
+    },
+    {
+     "id": 542,
+     "name": "Meniscopatellar ligament",
+     "side": "right"
+    },
+    {
+     "id": 543,
+     "name": "Transverse ligament of knee",
+     "side": "right"
+    },
+    {
+     "id": 544,
+     "name": "Posterior cruciate ligament",
+     "side": "right"
+    },
+    {
+     "id": 545,
+     "name": "Anterior cruciate ligament",
+     "side": "right"
+    },
+    {
+     "id": 546,
+     "name": "Fibular collateral ligament",
+     "side": "right"
+    },
+    {
+     "id": 547,
+     "name": "Oblique popliteal ligament",
+     "side": "right"
+    },
+    {
+     "id": 548,
+     "name": "Infrapatellar fat pad",
+     "side": "right"
+    },
+    {
+     "id": 549,
+     "name": "Arcuate popliteal ligament",
+     "side": "right"
+    },
+    {
+     "id": 550,
+     "name": "Popliteofibular ligament",
+     "side": "right"
+    },
+    {
+     "id": 551,
+     "name": "Lateral meniscus",
+     "side": "left"
+    },
+    {
+     "id": 552,
+     "name": "Articular capsule of knee joint",
+     "side": "left"
+    },
+    {
+     "id": 553,
+     "name": "Meniscopatellar ligament",
+     "side": "left"
+    },
+    {
+     "id": 554,
+     "name": "Transverse ligament of knee",
+     "side": "left"
+    },
+    {
+     "id": 555,
+     "name": "Posterior cruciate ligament",
+     "side": "left"
+    },
+    {
+     "id": 556,
+     "name": "Anterior cruciate ligament",
+     "side": "left"
+    },
+    {
+     "id": 557,
+     "name": "Fibular collateral ligament",
+     "side": "left"
+    },
+    {
+     "id": 558,
+     "name": "Oblique popliteal ligament",
+     "side": "left"
+    },
+    {
+     "id": 559,
+     "name": "Infrapatellar fat pad",
+     "side": "left"
+    },
+    {
+     "id": 560,
+     "name": "Arcuate popliteal ligament",
+     "side": "left"
+    },
+    {
+     "id": 561,
+     "name": "Popliteofibular ligament",
+     "side": "left"
+    },
+    {
+     "id": 562,
+     "name": "Anterior ligament of fibular head",
+     "side": "right"
+    },
+    {
+     "id": 563,
+     "name": "Posterior ligament of fibular head",
+     "side": "right"
+    },
+    {
+     "id": 564,
+     "name": "Articular capsule of superior tibiofibular joint",
+     "side": "right"
+    },
+    {
+     "id": 565,
+     "name": "Anterior ligament of fibular head",
+     "side": "left"
+    },
+    {
+     "id": 566,
+     "name": "Posterior ligament of fibular head",
+     "side": "left"
+    },
+    {
+     "id": 567,
+     "name": "Articular capsule of superior tibiofibular joint",
+     "side": "left"
+    },
+    {
+     "id": 568,
+     "name": "Posterior tibiotalar ligament",
+     "side": "right"
+    },
+    {
+     "id": 569,
+     "name": "Tibiocalcaneal ligament",
+     "side": "right"
+    },
+    {
+     "id": 570,
+     "name": "Tibionavicular ligament",
+     "side": "right"
+    },
+    {
+     "id": 571,
+     "name": "Tibiocalcaneal ligament",
+     "side": "left"
+    },
+    {
+     "id": 572,
+     "name": "Posterior tibiotalar ligament",
+     "side": "left"
+    },
+    {
+     "id": 573,
+     "name": "Tibionavicular ligament",
+     "side": "left"
+    },
+    {
+     "id": 574,
+     "name": "Posterior talofibular ligament",
+     "side": "right"
+    },
+    {
+     "id": 575,
+     "name": "Anterior talofibular ligament",
+     "side": "right"
+    },
+    {
+     "id": 576,
+     "name": "Calcaneofibular ligament",
+     "side": "right"
+    },
+    {
+     "id": 577,
+     "name": "Posterior talofibular ligament",
+     "side": "left"
+    },
+    {
+     "id": 578,
+     "name": "Calcaneofibular ligament",
+     "side": "left"
+    },
+    {
+     "id": 579,
+     "name": "Anterior talofibular ligament",
+     "side": "left"
+    },
+    {
+     "id": 580,
+     "name": "Lateral talocalcaneal ligament",
+     "side": "right"
+    },
+    {
+     "id": 581,
+     "name": "Medial talocalcaneal ligament",
+     "side": "right"
+    },
+    {
+     "id": 582,
+     "name": "Posterior talocalcaneal ligament",
+     "side": "right"
+    },
+    {
+     "id": 583,
+     "name": "Talocalcaneal interosseous ligament",
+     "side": "right"
+    },
+    {
+     "id": 584,
+     "name": "Anterior talocalcaneal ligament",
+     "side": "right"
+    },
+    {
+     "id": 585,
+     "name": "Lateral talocalcaneal ligament",
+     "side": "left"
+    },
+    {
+     "id": 586,
+     "name": "Medial talocalcaneal ligament",
+     "side": "left"
+    },
+    {
+     "id": 587,
+     "name": "Posterior talocalcaneal ligament",
+     "side": "left"
+    },
+    {
+     "id": 588,
+     "name": "Talocalcaneal interosseous ligament",
+     "side": "left"
+    },
+    {
+     "id": 589,
+     "name": "Anterior talocalcaneal ligament",
+     "side": "left"
+    },
+    {
+     "id": 590,
+     "name": "Calcaneonavicular ligament",
+     "side": "right"
+    },
+    {
+     "id": 591,
+     "name": "Calcaneocuboid ligament",
+     "side": "right"
+    },
+    {
+     "id": 592,
+     "name": "Calcaneonavicular ligament",
+     "side": "left"
+    },
+    {
+     "id": 593,
+     "name": "Calcaneocuboid ligament",
+     "side": "left"
+    },
+    {
+     "id": 594,
+     "name": "Plantar calcaneonavicular ligament",
+     "side": "right"
+    },
+    {
+     "id": 595,
+     "name": "Talonavicular ligament",
+     "side": "right"
+    },
+    {
+     "id": 596,
+     "name": "Plantar calcaneonavicular ligament",
+     "side": "left"
+    },
+    {
+     "id": 597,
+     "name": "Talonavicular ligament",
+     "side": "left"
+    },
+    {
+     "id": 598,
+     "name": "Plantar calcaneocuboid ligament",
+     "side": "right"
+    },
+    {
+     "id": 599,
+     "name": "Dorsal calcaneocuboid ligament",
+     "side": "right"
+    },
+    {
+     "id": 600,
+     "name": "Plantar calcaneocuboid ligament",
+     "side": "left"
+    },
+    {
+     "id": 601,
+     "name": "Dorsal calcaneocuboid ligament",
+     "side": "left"
+    },
+    {
+     "id": 602,
+     "name": "Long plantar ligament",
+     "side": "right"
+    },
+    {
+     "id": 603,
+     "name": "Long plantar ligament",
+     "side": "left"
+    },
+    {
+     "id": 604,
+     "name": "Dorsal cuneonavicular ligaments",
+     "side": "right"
+    },
+    {
+     "id": 605,
+     "name": "Plantar cuneonavicular ligaments",
+     "side": "right"
+    },
+    {
+     "id": 606,
+     "name": "Dorsal cuneonavicular ligaments",
+     "side": "left"
+    },
+    {
+     "id": 607,
+     "name": "Plantar cuneonavicular ligaments",
+     "side": "left"
+    },
+    {
+     "id": 608,
+     "name": "Cuneocuboid interosseous ligament",
+     "side": "right"
+    },
+    {
+     "id": 609,
+     "name": "Dorsal cuneocuboid ligament",
+     "side": "right"
+    },
+    {
+     "id": 610,
+     "name": "Plantar cuneocuboid ligament",
+     "side": "right"
+    },
+    {
+     "id": 611,
+     "name": "Cuneocuboid interosseous ligament",
+     "side": "left"
+    },
+    {
+     "id": 612,
+     "name": "Dorsal cuneocuboid ligament",
+     "side": "left"
+    },
+    {
+     "id": 613,
+     "name": "Plantar cuneocuboid ligament",
+     "side": "left"
+    },
+    {
+     "id": 614,
+     "name": "Plantar cuboideonavicular ligament",
+     "side": "right"
+    },
+    {
+     "id": 615,
+     "name": "Dorsal cuboideonavicular ligament",
+     "side": "right"
+    },
+    {
+     "id": 616,
+     "name": "Plantar cuboideonavicular ligament",
+     "side": "left"
+    },
+    {
+     "id": 617,
+     "name": "Dorsal cuboideonavicular ligament",
+     "side": "left"
+    },
+    {
+     "id": 618,
+     "name": "Intercuneiform interosseous ligaments",
+     "side": "right"
+    },
+    {
+     "id": 619,
+     "name": "Dorsal intercuneiform ligaments",
+     "side": "right"
+    },
+    {
+     "id": 620,
+     "name": "Plantar intercuneiform ligaments",
+     "side": "right"
+    },
+    {
+     "id": 621,
+     "name": "Intercuneiform interosseous ligaments",
+     "side": "left"
+    },
+    {
+     "id": 622,
+     "name": "Dorsal intercuneiform ligaments",
+     "side": "left"
+    },
+    {
+     "id": 623,
+     "name": "Plantar intercuneiform ligaments",
+     "side": "left"
+    },
+    {
+     "id": 624,
+     "name": "Dorsal tarsometatarsal ligaments",
+     "side": "right"
+    },
+    {
+     "id": 625,
+     "name": "Plantar tarsometatarsal ligaments",
+     "side": "right"
+    },
+    {
+     "id": 626,
+     "name": "Cuneometatarsal interosseous ligaments",
+     "side": "right"
+    },
+    {
+     "id": 627,
+     "name": "Dorsal tarsometatarsal ligaments",
+     "side": "left"
+    },
+    {
+     "id": 628,
+     "name": "Plantar tarsometatarsal ligaments",
+     "side": "left"
+    },
+    {
+     "id": 629,
+     "name": "Cuneometatarsal interosseous ligaments",
+     "side": "left"
+    },
+    {
+     "id": 630,
+     "name": "Dorsal metatarsal ligaments",
+     "side": "right"
+    },
+    {
+     "id": 631,
+     "name": "Plantar metatarsal ligaments",
+     "side": "right"
+    },
+    {
+     "id": 632,
+     "name": "Metatarsal interosseous ligaments",
+     "side": "right"
+    },
+    {
+     "id": 633,
+     "name": "Intersesamoid ligament",
+     "side": "right"
+    },
+    {
+     "id": 634,
+     "name": "Dorsal metatarsal ligaments",
+     "side": "left"
+    },
+    {
+     "id": 635,
+     "name": "Plantar metatarsal ligaments",
+     "side": "left"
+    },
+    {
+     "id": 636,
+     "name": "Metatarsal interosseous ligaments",
+     "side": "left"
+    },
+    {
+     "id": 637,
+     "name": "Intersesamoid ligament",
+     "side": "left"
+    },
+    {
+     "id": 638,
+     "name": "Collateral metatarsophalangeal ligaments",
+     "side": "right"
+    },
+    {
+     "id": 639,
+     "name": "Plantar metatarsophalangeal ligaments",
+     "side": "right"
+    },
+    {
+     "id": 640,
+     "name": "Deep transverse metatarsal ligament",
+     "side": "right"
+    },
+    {
+     "id": 641,
+     "name": "Articular capsules of metatarsophalangeal joints",
+     "side": "right"
+    },
+    {
+     "id": 642,
+     "name": "Collateral metatarsophalangeal ligaments",
+     "side": "left"
+    },
+    {
+     "id": 643,
+     "name": "Plantar metatarsophalangeal ligaments",
+     "side": "left"
+    },
+    {
+     "id": 644,
+     "name": "Deep transverse metatarsal ligament",
+     "side": "left"
+    },
+    {
+     "id": 645,
+     "name": "Articular capsules of metatarsophalangeal joints",
+     "side": "left"
+    },
+    {
+     "id": 646,
+     "name": "Articular capsules of distal interphalangeal joints of foot",
+     "side": "right"
+    },
+    {
+     "id": 647,
+     "name": "Articular capsule of interphalangeal joint of great toe",
+     "side": "right"
+    },
+    {
+     "id": 648,
+     "name": "Articular capsules of proximal interphalangeal joints of foot",
+     "side": "right"
+    },
+    {
+     "id": 649,
+     "name": "Collateral interphalangeal ligaments of foot",
+     "side": "right"
+    },
+    {
+     "id": 650,
+     "name": "Plantar interphalangeal ligaments",
+     "side": "right"
+    },
+    {
+     "id": 651,
+     "name": "Articular capsules of distal interphalangeal joints of foot",
+     "side": "left"
+    },
+    {
+     "id": 652,
+     "name": "Articular capsule of interphalangeal joint of great toe",
+     "side": "left"
+    },
+    {
+     "id": 653,
+     "name": "Articular capsules of proximal interphalangeal joints of foot",
+     "side": "left"
+    },
+    {
+     "id": 654,
+     "name": "Collateral interphalangeal ligaments of foot",
+     "side": "left"
+    },
+    {
+     "id": 655,
+     "name": "Plantar interphalangeal ligaments",
+     "side": "left"
+    },
+    {
+     "id": 656,
+     "name": "Interosseous membrane of forearm",
+     "side": "left"
+    },
+    {
+     "id": 657,
+     "name": "Interosseous membrane of forearm",
+     "side": "right"
+    }
+   ],
+   "triangles": 10734,
+   "ranges": [
+    [
+     29864,
+     10734
+    ]
+   ]
+  },
+  "heart": {
+   "name": "Heart",
+   "parts": [
+    {
+     "id": 658,
+     "name": "Inferior leaflet of right atrioventricular valve",
+     "side": "center"
+    },
+    {
+     "id": 659,
+     "name": "Septal leaflet of right atrioventricular valve",
+     "side": "center"
+    },
+    {
+     "id": 660,
+     "name": "Posterior leaflet of left atrioventricular valve",
+     "side": "center"
+    },
+    {
+     "id": 661,
+     "name": "Left coronary leaflet",
+     "side": "center"
+    },
+    {
+     "id": 662,
+     "name": "Non-coronary leaflet",
+     "side": "center"
+    },
+    {
+     "id": 663,
+     "name": "Right coronary leaflet",
+     "side": "center"
+    },
+    {
+     "id": 664,
+     "name": "Anterior semilunar leaflet of pulmonary valve",
+     "side": "center"
+    },
+    {
+     "id": 665,
+     "name": "Left semilunar leaflet of pulmonary valve",
+     "side": "center"
+    },
+    {
+     "id": 666,
+     "name": "Right semilunar leaflet of pulmonary valve",
+     "side": "center"
+    },
+    {
+     "id": 667,
+     "name": "Right atrium",
+     "side": "center"
+    },
+    {
+     "id": 668,
+     "name": "Inferior papillary muscle of right ventricle",
+     "side": "center"
+    },
+    {
+     "id": 669,
+     "name": "Anterior papillary muscle of right ventricle",
+     "side": "center"
+    },
+    {
+     "id": 670,
+     "name": "Septal papillary muscle of right ventricle",
+     "side": "center"
+    },
+    {
+     "id": 671,
+     "name": "Right ventricle",
+     "side": "center"
+    },
+    {
+     "id": 672,
+     "name": "Left atrium",
+     "side": "center"
+    },
+    {
+     "id": 673,
+     "name": "Inferior papillary muscle of left ventricle",
+     "side": "center"
+    },
+    {
+     "id": 674,
+     "name": "Left ventricle",
+     "side": "center"
+    }
+   ],
+   "triangles": 2451,
+   "ranges": [
+    [
+     40598,
+     2451
+    ]
+   ]
+  },
+  "pulmonary_trunk": {
+   "name": "Pulmonary trunk",
+   "parts": [
+    {
+     "id": 675,
+     "name": "Pulmonary trunk",
+     "side": "center"
+    }
+   ],
+   "triangles": 71,
+   "ranges": [
+    [
+     43049,
+     71
+    ]
+   ]
+  },
+  "intracranial_vessel": {
+   "name": "Blood vessel inside the skull",
+   "parts": [
+    {
+     "id": 676,
+     "name": "Anterior communicating artery",
+     "side": "center"
+    },
+    {
+     "id": 677,
+     "name": "Basilar venous plexus",
+     "side": "center"
+    },
+    {
+     "id": 678,
+     "name": "Cavernous sinus",
+     "side": "right"
+    },
+    {
+     "id": 679,
+     "name": "Cavernous sinus",
+     "side": "left"
+    }
+   ],
+   "triangles": 130,
+   "ranges": [
+    [
+     43120,
+     130
+    ]
+   ]
+  },
+  "trachea": {
+   "name": "Trachea",
+   "parts": [
+    {
+     "id": 680,
+     "name": "Pretracheal nodes",
+     "side": "right"
+    },
+    {
+     "id": 684,
+     "name": "Paratracheal cervical nodes",
+     "side": "center"
+    },
+    {
+     "id": 704,
+     "name": "Pretracheal nodes",
+     "side": "left"
+    },
+    {
+     "id": 825,
+     "name": "Paratracheal thoracic nodes",
+     "side": "center"
+    },
+    {
+     "id": 1203,
+     "name": "Trachea",
+     "side": "center"
+    }
+   ],
+   "triangles": 117,
+   "ranges": [
+    [
+     43250,
+     16
+    ],
+    [
+     43312,
+     14
+    ],
+    [
+     43674,
+     16
+    ],
+    [
+     45944,
+     14
+    ],
+    [
+     72099,
+     57
+    ]
+   ]
+  },
+  "lymph_node": {
+   "name": "Lymph node",
+   "parts": [
+    {
+     "id": 681,
+     "name": "Thyroid nodes",
+     "side": "right"
+    },
+    {
+     "id": 682,
+     "name": "Anterior inferior jugular nodes",
+     "side": "right"
+    },
+    {
+     "id": 683,
+     "name": "Supraclavicular nodes",
+     "side": "right"
+    },
+    {
+     "id": 685,
+     "name": "Retropharyngeal nodes",
+     "side": "right"
+    },
+    {
+     "id": 686,
+     "name": "Superficial lateral cervical nodes",
+     "side": "right"
+    },
+    {
+     "id": 687,
+     "name": "Jugulodigastric node",
+     "side": "right"
+    },
+    {
+     "id": 688,
+     "name": "Lateral superior jugular node",
+     "side": "right"
+    },
+    {
+     "id": 689,
+     "name": "Inferior deep lateral cervical nodes",
+     "side": "right"
+    },
+    {
+     "id": 690,
+     "name": "Posterior axillary nodes",
+     "side": "right"
+    },
+    {
+     "id": 691,
+     "name": "Brachial nodes",
+     "side": "right"
+    },
+    {
+     "id": 692,
+     "name": "Inferior diaphragmatic nodes",
+     "side": "center"
+    },
+    {
+     "id": 693,
+     "name": "Anterior axillary nodes",
+     "side": "right"
+    },
+    {
+     "id": 694,
+     "name": "Precaval nodes",
+     "side": "center"
+    },
+    {
+     "id": 695,
+     "name": "Lateral caval nodes",
+     "side": "center"
+    },
+    {
+     "id": 696,
+     "name": "Retrocaval nodes",
+     "side": "center"
+    },
+    {
+     "id": 697,
+     "name": "Occipital nodes",
+     "side": "left"
+    },
+    {
+     "id": 698,
+     "name": "Nasolabial node",
+     "side": "left"
+    },
+    {
+     "id": 699,
+     "name": "Bucinator node",
+     "side": "left"
+    },
+    {
+     "id": 700,
+     "name": "Mandibular node",
+     "side": "left"
+    },
+    {
+     "id": 701,
+     "name": "Submental nodes",
+     "side": "left"
+    },
+    {
+     "id": 702,
+     "name": "Mastoid nodes",
+     "side": "left"
+    },
+    {
+     "id": 705,
+     "name": "Thyroid nodes",
+     "side": "left"
+    },
+    {
+     "id": 706,
+     "name": "Anterior inferior jugular nodes",
+     "side": "left"
+    },
+    {
+     "id": 707,
+     "name": "Supraclavicular nodes",
+     "side": "left"
+    },
+    {
+     "id": 708,
+     "name": "Retropharyngeal nodes",
+     "side": "left"
+    },
+    {
+     "id": 709,
+     "name": "Superficial lateral cervical nodes",
+     "side": "left"
+    },
+    {
+     "id": 710,
+     "name": "Superficial anterior cervical nodes",
+     "side": "center"
+    },
+    {
+     "id": 711,
+     "name": "Jugulodigastric node",
+     "side": "left"
+    },
+    {
+     "id": 712,
+     "name": "Lateral superior jugular node",
+     "side": "left"
+    },
+    {
+     "id": 713,
+     "name": "Inferior deep lateral cervical nodes",
+     "side": "left"
+    },
+    {
+     "id": 714,
+     "name": "Posterior axillary nodes",
+     "side": "left"
+    },
+    {
+     "id": 715,
+     "name": "Brachial nodes",
+     "side": "left"
+    },
+    {
+     "id": 716,
+     "name": "Interpectoral nodes",
+     "side": "left"
+    },
+    {
+     "id": 717,
+     "name": "Infraclavicular nodes",
+     "side": "left"
+    },
+    {
+     "id": 718,
+     "name": "Cubital nodes",
+     "side": "left"
+    },
+    {
+     "id": 719,
+     "name": "Supratrochlear nodes",
+     "side": "left"
+    },
+    {
+     "id": 720,
+     "name": "Anterior axillary nodes",
+     "side": "left"
+    },
+    {
+     "id": 721,
+     "name": "Intermediate lumbar nodes",
+     "side": "center"
+    },
+    {
+     "id": 722,
+     "name": "Pre-aortic nodes",
+     "side": "center"
+    },
+    {
+     "id": 723,
+     "name": "Lateral aortic nodes",
+     "side": "center"
+    },
+    {
+     "id": 724,
+     "name": "Retro-aortic nodes",
+     "side": "center"
+    },
+    {
+     "id": 725,
+     "name": "Inferior epigastric nodes",
+     "side": "left"
+    },
+    {
+     "id": 726,
+     "name": "Coeliac nodes",
+     "side": "center"
+    },
+    {
+     "id": 727,
+     "name": "Right gastric nodes",
+     "side": "center"
+    },
+    {
+     "id": 728,
+     "name": "Right gastro-omental nodes",
+     "side": "center"
+    },
+    {
+     "id": 729,
+     "name": "Suprapyloric node",
+     "side": "center"
+    },
+    {
+     "id": 730,
+     "name": "Subpyloric nodes",
+     "side": "center"
+    },
+    {
+     "id": 731,
+     "name": "Retropyloric nodes",
+     "side": "center"
+    },
+    {
+     "id": 732,
+     "name": "Superior pancreatic nodes",
+     "side": "center"
+    },
+    {
+     "id": 733,
+     "name": "Inferior pancreatic nodes",
+     "side": "center"
+    },
+    {
+     "id": 734,
+     "name": "Splenic nodes",
+     "side": "center"
+    },
+    {
+     "id": 735,
+     "name": "Superior pancreaticoduodenal nodes",
+     "side": "center"
+    },
+    {
+     "id": 736,
+     "name": "Cystic node",
+     "side": "center"
+    },
+    {
+     "id": 737,
+     "name": "Paracolic superior mesenteric nodes",
+     "side": "center"
+    },
+    {
+     "id": 738,
+     "name": "Central superior mesenteric nodes",
+     "side": "center"
+    },
+    {
+     "id": 739,
+     "name": "Ileocolic nodes",
+     "side": "center"
+    },
+    {
+     "id": 743,
+     "name": "Precaecal nodes",
+     "side": "center"
+    },
+    {
+     "id": 744,
+     "name": "Retrocaecal nodes",
+     "side": "center"
+    },
+    {
+     "id": 745,
+     "name": "Appendicular nodes",
+     "side": "center"
+    },
+    {
+     "id": 746,
+     "name": "Juxta-intestinal mesenteric nodes",
+     "side": "center"
+    },
+    {
+     "id": 747,
+     "name": "Middle colic nodes",
+     "side": "center"
+    },
+    {
+     "id": 748,
+     "name": "Right colic nodes",
+     "side": "center"
+    },
+    {
+     "id": 749,
+     "name": "Left colic nodes",
+     "side": "center"
+    },
+    {
+     "id": 750,
+     "name": "Sigmoid nodes",
+     "side": "center"
+    },
+    {
+     "id": 751,
+     "name": "Subaortic nodes",
+     "side": "center"
+    },
+    {
+     "id": 752,
+     "name": "Medial common iliac nodes",
+     "side": "center"
+    },
+    {
+     "id": 753,
+     "name": "Lateral common iliac nodes",
+     "side": "center"
+    },
+    {
+     "id": 754,
+     "name": "Intermediate common iliac nodes",
+     "side": "center"
+    },
+    {
+     "id": 755,
+     "name": "Intermediate external iliac nodes",
+     "side": "right"
+    },
+    {
+     "id": 756,
+     "name": "Intermediate external iliac nodes",
+     "side": "left"
+    },
+    {
+     "id": 757,
+     "name": "Medial external iliac nodes",
+     "side": "right"
+    },
+    {
+     "id": 758,
+     "name": "Medial external iliac nodes",
+     "side": "left"
+    },
+    {
+     "id": 759,
+     "name": "Lateral lacunar node",
+     "side": "right"
+    },
+    {
+     "id": 760,
+     "name": "Obturator nodes",
+     "side": "right"
+    },
+    {
+     "id": 761,
+     "name": "Obturator nodes",
+     "side": "left"
+    },
+    {
+     "id": 762,
+     "name": "Inferior gluteal nodes",
+     "side": "right"
+    },
+    {
+     "id": 763,
+     "name": "Superior gluteal nodes",
+     "side": "right"
+    },
+    {
+     "id": 764,
+     "name": "Inferior gluteal nodes",
+     "side": "left"
+    },
+    {
+     "id": 765,
+     "name": "Superior gluteal nodes",
+     "side": "left"
+    },
+    {
+     "id": 766,
+     "name": "Lateral sacral nodes",
+     "side": "right"
+    },
+    {
+     "id": 767,
+     "name": "Lateral sacral nodes",
+     "side": "left"
+    },
+    {
+     "id": 768,
+     "name": "Prevesical nodes",
+     "side": "center"
+    },
+    {
+     "id": 769,
+     "name": "Postvesical nodes",
+     "side": "center"
+    },
+    {
+     "id": 770,
+     "name": "Lateral vesical nodes",
+     "side": "right"
+    },
+    {
+     "id": 771,
+     "name": "Lateral vesical nodes",
+     "side": "left"
+    },
+    {
+     "id": 772,
+     "name": "Pararectal nodes",
+     "side": "center"
+    },
+    {
+     "id": 773,
+     "name": "Inferior superficial inguinal nodes",
+     "side": "right"
+    },
+    {
+     "id": 774,
+     "name": "Superolateral superficial inguinal nodes",
+     "side": "left"
+    },
+    {
+     "id": 775,
+     "name": "Inferior superficial inguinal nodes",
+     "side": "left"
+    },
+    {
+     "id": 776,
+     "name": "Superomedial superficial inguinal nodes",
+     "side": "left"
+    },
+    {
+     "id": 777,
+     "name": "Superolateral superficial inguinal nodes",
+     "side": "right"
+    },
+    {
+     "id": 778,
+     "name": "Superomedial superficial inguinal nodes",
+     "side": "right"
+    },
+    {
+     "id": 779,
+     "name": "Proximal deep inguinal node",
+     "side": "left"
+    },
+    {
+     "id": 780,
+     "name": "Intermediate deep inguinal node",
+     "side": "left"
+    },
+    {
+     "id": 781,
+     "name": "Proximal deep inguinal node",
+     "side": "right"
+    },
+    {
+     "id": 782,
+     "name": "Intermediate deep inguinal node",
+     "side": "right"
+    },
+    {
+     "id": 783,
+     "name": "Superficial popliteal nodes",
+     "side": "left"
+    },
+    {
+     "id": 784,
+     "name": "Deep popliteal nodes",
+     "side": "left"
+    },
+    {
+     "id": 785,
+     "name": "Deep popliteal nodes",
+     "side": "right"
+    },
+    {
+     "id": 786,
+     "name": "Superficial popliteal nodes",
+     "side": "right"
+    },
+    {
+     "id": 787,
+     "name": "Anterior tibial node",
+     "side": "left"
+    },
+    {
+     "id": 788,
+     "name": "Anterior tibial node",
+     "side": "right"
+    },
+    {
+     "id": 789,
+     "name": "Fibular node",
+     "side": "left"
+    },
+    {
+     "id": 790,
+     "name": "Posterior tibial node",
+     "side": "left"
+    },
+    {
+     "id": 791,
+     "name": "Fibular node",
+     "side": "right"
+    },
+    {
+     "id": 792,
+     "name": "Posterior tibial node",
+     "side": "right"
+    },
+    {
+     "id": 793,
+     "name": "Lateral lacunar node",
+     "side": "left"
+    },
+    {
+     "id": 794,
+     "name": "Pre-auricular nodes",
+     "side": "right"
+    },
+    {
+     "id": 796,
+     "name": "Infra-auricular nodes",
+     "side": "left"
+    },
+    {
+     "id": 797,
+     "name": "Pre-auricular nodes",
+     "side": "left"
+    },
+    {
+     "id": 799,
+     "name": "Apical axillary nodes",
+     "side": "left"
+    },
+    {
+     "id": 800,
+     "name": "Apical axillary nodes",
+     "side": "right"
+    },
+    {
+     "id": 801,
+     "name": "Central axillary nodes",
+     "side": "left"
+    },
+    {
+     "id": 802,
+     "name": "Central axillary nodes",
+     "side": "right"
+    },
+    {
+     "id": 803,
+     "name": "Lateral axillary nodes",
+     "side": "left"
+    },
+    {
+     "id": 804,
+     "name": "Lateral axillary nodes",
+     "side": "right"
+    },
+    {
+     "id": 807,
+     "name": "Interpectoral nodes",
+     "side": "right"
+    },
+    {
+     "id": 808,
+     "name": "Occipital nodes",
+     "side": "right"
+    },
+    {
+     "id": 809,
+     "name": "Nasolabial node",
+     "side": "right"
+    },
+    {
+     "id": 810,
+     "name": "Bucinator node",
+     "side": "right"
+    },
+    {
+     "id": 811,
+     "name": "Mandibular node",
+     "side": "right"
+    },
+    {
+     "id": 812,
+     "name": "Submental nodes",
+     "side": "right"
+    },
+    {
+     "id": 813,
+     "name": "Mastoid nodes",
+     "side": "right"
+    },
+    {
+     "id": 815,
+     "name": "Submandibular nodes",
+     "side": "right"
+    },
+    {
+     "id": 816,
+     "name": "Infra-auricular nodes",
+     "side": "right"
+    },
+    {
+     "id": 817,
+     "name": "Infraclavicular nodes",
+     "side": "right"
+    },
+    {
+     "id": 818,
+     "name": "Cubital nodes",
+     "side": "right"
+    },
+    {
+     "id": 819,
+     "name": "Supratrochlear nodes",
+     "side": "right"
+    },
+    {
+     "id": 820,
+     "name": "Inferior epigastric nodes",
+     "side": "right"
+    },
+    {
+     "id": 821,
+     "name": "Superior tracheobronchial nodes",
+     "side": "center"
+    },
+    {
+     "id": 822,
+     "name": "Superior diaphragmatic nodes",
+     "side": "center"
+    },
+    {
+     "id": 823,
+     "name": "Prevertebral nodes",
+     "side": "center"
+    },
+    {
+     "id": 824,
+     "name": "Prepericardial nodes",
+     "side": "center"
+    },
+    {
+     "id": 826,
+     "name": "Parasternal nodes",
+     "side": "right"
+    },
+    {
+     "id": 827,
+     "name": "Parasternal nodes",
+     "side": "left"
+    },
+    {
+     "id": 828,
+     "name": "Node of ligamentum arteriosum",
+     "side": "center"
+    },
+    {
+     "id": 829,
+     "name": "Node of arch of azygos vein",
+     "side": "center"
+    },
+    {
+     "id": 830,
+     "name": "Lateral pericardial nodes",
+     "side": "center"
+    },
+    {
+     "id": 831,
+     "name": "Juxta-oesophageal nodes",
+     "side": "center"
+    },
+    {
+     "id": 832,
+     "name": "Intrapulmonary nodes",
+     "side": "center"
+    },
+    {
+     "id": 833,
+     "name": "Intercostal nodes",
+     "side": "right"
+    },
+    {
+     "id": 834,
+     "name": "Intercostal nodes",
+     "side": "left"
+    },
+    {
+     "id": 835,
+     "name": "Inferior tracheobronchial nodes",
+     "side": "center"
+    },
+    {
+     "id": 836,
+     "name": "Brachiocephalic nodes",
+     "side": "center"
+    },
+    {
+     "id": 837,
+     "name": "Submandibular nodes",
+     "side": "left"
+    }
+   ],
+   "triangles": 2508,
+   "ranges": [
+    [
+     43266,
+     46
+    ],
+    [
+     43326,
+     332
+    ],
+    [
+     43690,
+     670
+    ],
+    [
+     44530,
+     820
+    ],
+    [
+     45418,
+     32
+    ],
+    [
+     45482,
+     96
+    ],
+    [
+     45610,
+     164
+    ],
+    [
+     45790,
+     154
+    ],
+    [
+     45958,
+     194
+    ]
+   ]
+  },
+  "palatine_tonsil": {
+   "name": "Palatine tonsil",
+   "parts": [
+    {
+     "id": 703,
+     "name": "Palatine tonsil",
+     "side": "left"
+    },
+    {
+     "id": 814,
+     "name": "Palatine tonsil",
+     "side": "right"
+    }
+   ],
+   "triangles": 32,
+   "ranges": [
+    [
+     43658,
+     16
+    ],
+    [
+     45774,
+     16
+    ]
+   ]
+  },
+  "thymus": {
+   "name": "Thymus",
+   "parts": [
+    {
+     "id": 740,
+     "name": "Left lobe of thymus",
+     "side": "center"
+    },
+    {
+     "id": 741,
+     "name": "Right lobe of thymus",
+     "side": "center"
+    }
+   ],
+   "triangles": 46,
+   "ranges": [
+    [
+     44360,
+     46
+    ]
+   ]
+  },
+  "spleen": {
+   "name": "Spleen",
+   "parts": [
+    {
+     "id": 742,
+     "name": "Spleen",
+     "side": "center"
+    }
+   ],
+   "triangles": 124,
+   "ranges": [
+    [
+     44406,
+     124
+    ]
+   ]
+  },
+  "salivary_gland": {
+   "name": "Salivary gland",
+   "parts": [
+    {
+     "id": 795,
+     "name": "Intraglandular parotid nodes",
+     "side": "right"
+    },
+    {
+     "id": 798,
+     "name": "Intraglandular parotid nodes",
+     "side": "left"
+    },
+    {
+     "id": 805,
+     "name": "Superficial parotid nodes",
+     "side": "left"
+    },
+    {
+     "id": 806,
+     "name": "Superficial parotid nodes",
+     "side": "right"
+    },
+    {
+     "id": 1171,
+     "name": "Parotid gland",
+     "side": "right"
+    },
+    {
+     "id": 1172,
+     "name": "Accessory parotid gland",
+     "side": "right"
+    },
+    {
+     "id": 1173,
+     "name": "Parotid gland",
+     "side": "left"
+    },
+    {
+     "id": 1174,
+     "name": "Accessory parotid gland",
+     "side": "left"
+    },
+    {
+     "id": 1175,
+     "name": "Sublingual gland",
+     "side": "left"
+    },
+    {
+     "id": 1176,
+     "name": "Sublingual gland",
+     "side": "right"
+    },
+    {
+     "id": 1177,
+     "name": "Submandibular gland",
+     "side": "left"
+    },
+    {
+     "id": 1178,
+     "name": "Submandibular gland",
+     "side": "right"
+    }
+   ],
+   "triangles": 461,
+   "ranges": [
+    [
+     45350,
+     68
+    ],
+    [
+     45450,
+     32
+    ],
+    [
+     45578,
+     32
+    ],
+    [
+     67357,
+     329
+    ]
+   ]
+  },
+  "brain": {
+   "name": "Brain",
+   "parts": [
+    {
+     "id": 838,
+     "name": "Tentorium cerebelli",
+     "side": "right"
+    },
+    {
+     "id": 839,
+     "name": "Falx cerebri",
+     "side": "center"
+    },
+    {
+     "id": 841,
+     "name": "Choroid plexus",
+     "side": "right"
+    },
+    {
+     "id": 842,
+     "name": "Choroid plexus",
+     "side": "left"
+    },
+    {
+     "id": 843,
+     "name": "Temporal pole",
+     "side": "left"
+    },
+    {
+     "id": 844,
+     "name": "Occipital pole",
+     "side": "left"
+    },
+    {
+     "id": 845,
+     "name": "Central sulcus",
+     "side": "left"
+    },
+    {
+     "id": 846,
+     "name": "Parieto-occipital sulcus",
+     "side": "left"
+    },
+    {
+     "id": 847,
+     "name": "Subparietal sulcus",
+     "side": "left"
+    },
+    {
+     "id": 848,
+     "name": "Cingulate sulcus (Marginal part)",
+     "side": "left"
+    },
+    {
+     "id": 849,
+     "name": "Circular sulcus of insula",
+     "side": "left"
+    },
+    {
+     "id": 850,
+     "name": "Collateral sulcus",
+     "side": "left"
+    },
+    {
+     "id": 851,
+     "name": "Anterior occipital sulcus",
+     "side": "left"
+    },
+    {
+     "id": 852,
+     "name": "Opercular part of inferior frontal gyrus",
+     "side": "left"
+    },
+    {
+     "id": 853,
+     "name": "Orbital part of inferior frontal gyrus",
+     "side": "left"
+    },
+    {
+     "id": 854,
+     "name": "Triangular part of inferior frontal gyrus",
+     "side": "left"
+    },
+    {
+     "id": 855,
+     "name": "Orbital gyri (Frontomarginal gyrus and sulcus)",
+     "side": "left"
+    },
+    {
+     "id": 856,
+     "name": "Paracentral gyrus and sulcus",
+     "side": "left"
+    },
+    {
+     "id": 857,
+     "name": "Transverse frontopolar gyrus and sulcus",
+     "side": "left"
+    },
+    {
+     "id": 858,
+     "name": "Straight gyrus (Gyrus rectus)",
+     "side": "left"
+    },
+    {
+     "id": 859,
+     "name": "Lat_Fis-ant-Vertical",
+     "side": "left"
+    },
+    {
+     "id": 860,
+     "name": "Inferior frontal sulcus",
+     "side": "left"
+    },
+    {
+     "id": 861,
+     "name": "Middle frontal gyrus",
+     "side": "left"
+    },
+    {
+     "id": 862,
+     "name": "Orbital gyri",
+     "side": "left"
+    },
+    {
+     "id": 863,
+     "name": "Precentral gyrus",
+     "side": "left"
+    },
+    {
+     "id": 864,
+     "name": "Superior frontal gyrus",
+     "side": "left"
+    },
+    {
+     "id": 865,
+     "name": "Superior frontal sulcus",
+     "side": "left"
+    },
+    {
+     "id": 866,
+     "name": "Paracentral sulcus",
+     "side": "left"
+    },
+    {
+     "id": 867,
+     "name": "Orbital sulci (H-shaped orbital sulci)",
+     "side": "left"
+    },
+    {
+     "id": 868,
+     "name": "Orbital sulci (Lateral Orbital sulcus)",
+     "side": "left"
+    },
+    {
+     "id": 869,
+     "name": "Olfactory sulcus",
+     "side": "left"
+    },
+    {
+     "id": 870,
+     "name": "Precentral sulcus (inferior part)",
+     "side": "left"
+    },
+    {
+     "id": 871,
+     "name": "Precentral sulcus (Superior part)",
+     "side": "left"
+    },
+    {
+     "id": 872,
+     "name": "Angular gyrus",
+     "side": "left"
+    },
+    {
+     "id": 873,
+     "name": "Supramarginal gyrus",
+     "side": "left"
+    },
+    {
+     "id": 874,
+     "name": "Postcentral gyrus",
+     "side": "left"
+    },
+    {
+     "id": 875,
+     "name": "Postcentral sulcus",
+     "side": "left"
+    },
+    {
+     "id": 876,
+     "name": "Precuneus",
+     "side": "left"
+    },
+    {
+     "id": 877,
+     "name": "Superior parietal lobule",
+     "side": "left"
+    },
+    {
+     "id": 878,
+     "name": "Intraparietal sulcus",
+     "side": "left"
+    },
+    {
+     "id": 879,
+     "name": "Inferior occipital gyrus and sulcus",
+     "side": "left"
+    },
+    {
+     "id": 880,
+     "name": "Lingual gyrus",
+     "side": "left"
+    },
+    {
+     "id": 881,
+     "name": "Lateral occipital gyrus (Middle occipital gyrus)",
+     "side": "left"
+    },
+    {
+     "id": 882,
+     "name": "Calcarine sulcus",
+     "side": "left"
+    },
+    {
+     "id": 883,
+     "name": "Cuneus",
+     "side": "left"
+    },
+    {
+     "id": 884,
+     "name": "Superior occipital gyri",
+     "side": "left"
+    },
+    {
+     "id": 885,
+     "name": "Lunate sulcus",
+     "side": "left"
+    },
+    {
+     "id": 886,
+     "name": "Transverse occipital sulcus",
+     "side": "left"
+    },
+    {
+     "id": 887,
+     "name": "Transverse temporal gyri",
+     "side": "left"
+    },
+    {
+     "id": 888,
+     "name": "Temporal plane",
+     "side": "left"
+    },
+    {
+     "id": 889,
+     "name": "Superior temporal gyrus (Lateral part)",
+     "side": "left"
+    },
+    {
+     "id": 890,
+     "name": "Lateral occipitotemporal gyrus",
+     "side": "left"
+    },
+    {
+     "id": 891,
+     "name": "Medial occipitotemporal gyrus (Parahippocampal)",
+     "side": "left"
+    },
+    {
+     "id": 892,
+     "name": "Inferior temporal sulcus",
+     "side": "left"
+    },
+    {
+     "id": 893,
+     "name": "Inferior temporal gyrus",
+     "side": "left"
+    },
+    {
+     "id": 894,
+     "name": "Middle temporal gyrus",
+     "side": "left"
+    },
+    {
+     "id": 895,
+     "name": "Superior temporal sulcus",
+     "side": "left"
+    },
+    {
+     "id": 896,
+     "name": "Occipitotemporal sulcus (Lateral part)",
+     "side": "left"
+    },
+    {
+     "id": 897,
+     "name": "Insula (Subcentral gyrus and ant. and post. sulci)",
+     "side": "left"
+    },
+    {
+     "id": 898,
+     "name": "Cingulate gyrus and sulcus (Middle anterior part)",
+     "side": "left"
+    },
+    {
+     "id": 899,
+     "name": "Cingulate gyrus and sulcus (Middle posterior part)",
+     "side": "left"
+    },
+    {
+     "id": 900,
+     "name": "Cingulate gyrus and sulcus (Posterior dorsal part)",
+     "side": "left"
+    },
+    {
+     "id": 901,
+     "name": "Cingulate gyrus (Posteroventral part)",
+     "side": "left"
+    },
+    {
+     "id": 902,
+     "name": "Hippocampus",
+     "side": "right"
+    },
+    {
+     "id": 903,
+     "name": "Hippocampus",
+     "side": "left"
+    },
+    {
+     "id": 904,
+     "name": "Amygdaloid body",
+     "side": "right"
+    },
+    {
+     "id": 905,
+     "name": "Amygdaloid body",
+     "side": "left"
+    },
+    {
+     "id": 906,
+     "name": "Septal nuclei",
+     "side": "center"
+    },
+    {
+     "id": 907,
+     "name": "Caudate nucleus",
+     "side": "right"
+    },
+    {
+     "id": 908,
+     "name": "Caudate nucleus",
+     "side": "left"
+    },
+    {
+     "id": 909,
+     "name": "Putamen",
+     "side": "right"
+    },
+    {
+     "id": 910,
+     "name": "Putamen",
+     "side": "left"
+    },
+    {
+     "id": 911,
+     "name": "Globus pallidus",
+     "side": "right"
+    },
+    {
+     "id": 912,
+     "name": "Globus pallidus",
+     "side": "left"
+    },
+    {
+     "id": 913,
+     "name": "Lentiform nucleus",
+     "side": "right"
+    },
+    {
+     "id": 914,
+     "name": "Lentiform nucleus",
+     "side": "left"
+    },
+    {
+     "id": 915,
+     "name": "Corpus callosum",
+     "side": "center"
+    },
+    {
+     "id": 916,
+     "name": "Anterior commissure",
+     "side": "center"
+    },
+    {
+     "id": 917,
+     "name": "Hippocampal commissure",
+     "side": "center"
+    },
+    {
+     "id": 918,
+     "name": "Fornix",
+     "side": "right"
+    },
+    {
+     "id": 919,
+     "name": "Fornix",
+     "side": "left"
+    },
+    {
+     "id": 920,
+     "name": "Stria terminalis",
+     "side": "right"
+    },
+    {
+     "id": 921,
+     "name": "Stria terminalis",
+     "side": "left"
+    },
+    {
+     "id": 922,
+     "name": "White matter of telencephalon",
+     "side": "left"
+    },
+    {
+     "id": 923,
+     "name": "Lateral ventricle",
+     "side": "right"
+    },
+    {
+     "id": 924,
+     "name": "Lateral ventricle",
+     "side": "left"
+    },
+    {
+     "id": 925,
+     "name": "Septum pellucidum",
+     "side": "center"
+    },
+    {
+     "id": 926,
+     "name": "Lat_Fis-ant-Horizont",
+     "side": "left"
+    },
+    {
+     "id": 927,
+     "name": "Lat_Fis-post",
+     "side": "left"
+    },
+    {
+     "id": 928,
+     "name": "Posterior transverse collateral sulcus",
+     "side": "left"
+    },
+    {
+     "id": 929,
+     "name": "Sulcus interm_prim-Jensen",
+     "side": "left"
+    },
+    {
+     "id": 930,
+     "name": "Habenula",
+     "side": "center"
+    },
+    {
+     "id": 931,
+     "name": "Optic tract",
+     "side": "right"
+    },
+    {
+     "id": 932,
+     "name": "Optic tract",
+     "side": "left"
+    },
+    {
+     "id": 933,
+     "name": "Thalamus",
+     "side": "right"
+    },
+    {
+     "id": 934,
+     "name": "Thalamus",
+     "side": "left"
+    },
+    {
+     "id": 935,
+     "name": "Hypothalamus",
+     "side": "center"
+    },
+    {
+     "id": 936,
+     "name": "Stria medullaris thalami",
+     "side": "right"
+    },
+    {
+     "id": 937,
+     "name": "Stria medullaris thalami",
+     "side": "left"
+    },
+    {
+     "id": 938,
+     "name": "Posterior commissure",
+     "side": "center"
+    },
+    {
+     "id": 939,
+     "name": "Third ventricle",
+     "side": "center"
+    },
+    {
+     "id": 940,
+     "name": "Lateral geniculate body",
+     "side": "right"
+    },
+    {
+     "id": 941,
+     "name": "Medial geniculate body",
+     "side": "right"
+    },
+    {
+     "id": 942,
+     "name": "Mamillary body",
+     "side": "left"
+    },
+    {
+     "id": 943,
+     "name": "Mamillary body",
+     "side": "right"
+    },
+    {
+     "id": 944,
+     "name": "Optic chiasm",
+     "side": "right"
+    },
+    {
+     "id": 945,
+     "name": "Lateral geniculate body",
+     "side": "left"
+    },
+    {
+     "id": 946,
+     "name": "Medial geniculate body",
+     "side": "left"
+    },
+    {
+     "id": 947,
+     "name": "Optic chiasm",
+     "side": "left"
+    },
+    {
+     "id": 948,
+     "name": "Base of peduncle",
+     "side": "right"
+    },
+    {
+     "id": 949,
+     "name": "Base of peduncle",
+     "side": "left"
+    },
+    {
+     "id": 950,
+     "name": "Nucleus of oculomotor nerve",
+     "side": "left"
+    },
+    {
+     "id": 951,
+     "name": "Nucleus of oculomotor nerve",
+     "side": "right"
+    },
+    {
+     "id": 952,
+     "name": "Accessory nucleus of oculomotor nerve",
+     "side": "right"
+    },
+    {
+     "id": 953,
+     "name": "Accessory nucleus of oculomotor nerve",
+     "side": "left"
+    },
+    {
+     "id": 954,
+     "name": "Red nucleus",
+     "side": "left"
+    },
+    {
+     "id": 955,
+     "name": "Red nucleus",
+     "side": "right"
+    },
+    {
+     "id": 956,
+     "name": "Aqueduct of midbrain",
+     "side": "center"
+    },
+    {
+     "id": 957,
+     "name": "Superior colliculus",
+     "side": "right"
+    },
+    {
+     "id": 958,
+     "name": "Superior colliculus",
+     "side": "left"
+    },
+    {
+     "id": 959,
+     "name": "Inferior colliculus",
+     "side": "right"
+    },
+    {
+     "id": 960,
+     "name": "Inferior colliculus",
+     "side": "left"
+    },
+    {
+     "id": 961,
+     "name": "Midbrain",
+     "side": "right"
+    },
+    {
+     "id": 962,
+     "name": "Interpeduncular fossa",
+     "side": "left"
+    },
+    {
+     "id": 963,
+     "name": "Interpeduncular fossa",
+     "side": "right"
+    },
+    {
+     "id": 964,
+     "name": "Midbrain",
+     "side": "left"
+    },
+    {
+     "id": 967,
+     "name": "Nucleus of abducens nerve",
+     "side": "left"
+    },
+    {
+     "id": 968,
+     "name": "Nucleus of abducens nerve",
+     "side": "right"
+    },
+    {
+     "id": 969,
+     "name": "Motor nucleus of facial nerve",
+     "side": "left"
+    },
+    {
+     "id": 970,
+     "name": "Motor nucleus of facial nerve",
+     "side": "right"
+    },
+    {
+     "id": 971,
+     "name": "Superior salivatory nucleus",
+     "side": "left"
+    },
+    {
+     "id": 972,
+     "name": "Superior salivatory nucleus",
+     "side": "right"
+    },
+    {
+     "id": 973,
+     "name": "Pons",
+     "side": "right"
+    },
+    {
+     "id": 974,
+     "name": "Pons",
+     "side": "left"
+    },
+    {
+     "id": 975,
+     "name": "Fourth ventricle",
+     "side": "center"
+    },
+    {
+     "id": 977,
+     "name": "Medulla oblongata",
+     "side": "left"
+    },
+    {
+     "id": 978,
+     "name": "Pyramid of medulla oblongata",
+     "side": "left"
+    },
+    {
+     "id": 979,
+     "name": "Olive",
+     "side": "right"
+    },
+    {
+     "id": 980,
+     "name": "Olive",
+     "side": "left"
+    },
+    {
+     "id": 981,
+     "name": "Pyramid of medulla oblongata",
+     "side": "right"
+    },
+    {
+     "id": 982,
+     "name": "Nucleus of accessory nerve",
+     "side": "right"
+    },
+    {
+     "id": 983,
+     "name": "Nucleus of accessory nerve",
+     "side": "left"
+    },
+    {
+     "id": 984,
+     "name": "Sensory root of trigeminal nerve",
+     "side": "right"
+    },
+    {
+     "id": 985,
+     "name": "Sensory root of trigeminal nerve",
+     "side": "left"
+    },
+    {
+     "id": 986,
+     "name": "Motor root of trigeminal nerve",
+     "side": "left"
+    },
+    {
+     "id": 987,
+     "name": "Motor root of trigeminal nerve",
+     "side": "right"
+    },
+    {
+     "id": 1011,
+     "name": "Wing of central lobule",
+     "side": "left"
+    },
+    {
+     "id": 1012,
+     "name": "Uvula of vermis",
+     "side": "center"
+    },
+    {
+     "id": 1013,
+     "name": "Tuber of vermis",
+     "side": "center"
+    },
+    {
+     "id": 1014,
+     "name": "Tonsil of cerebellum",
+     "side": "left"
+    },
+    {
+     "id": 1015,
+     "name": "Superior semilunar lobule",
+     "side": "left"
+    },
+    {
+     "id": 1016,
+     "name": "Superior cerebellar peduncle",
+     "side": "left"
+    },
+    {
+     "id": 1017,
+     "name": "Pyramis of vermis",
+     "side": "center"
+    },
+    {
+     "id": 1018,
+     "name": "Posterior quadrangular lobule",
+     "side": "left"
+    },
+    {
+     "id": 1019,
+     "name": "Peduncle of flocculus",
+     "side": "left"
+    },
+    {
+     "id": 1020,
+     "name": "Nodule of vermis",
+     "side": "center"
+    },
+    {
+     "id": 1021,
+     "name": "Lingula of cerebellum",
+     "side": "center"
+    },
+    {
+     "id": 1022,
+     "name": "Inferior semilunar lobule",
+     "side": "left"
+    },
+    {
+     "id": 1023,
+     "name": "Gracile lobule",
+     "side": "left"
+    },
+    {
+     "id": 1024,
+     "name": "Folium of vermis",
+     "side": "center"
+    },
+    {
+     "id": 1025,
+     "name": "Flocculus",
+     "side": "left"
+    },
+    {
+     "id": 1026,
+     "name": "Declive",
+     "side": "center"
+    },
+    {
+     "id": 1027,
+     "name": "Culmen",
+     "side": "center"
+    },
+    {
+     "id": 1028,
+     "name": "Central lobule",
+     "side": "center"
+    },
+    {
+     "id": 1029,
+     "name": "Biventral lobule",
+     "side": "left"
+    },
+    {
+     "id": 1030,
+     "name": "Anterior quadrangular lobule",
+     "side": "left"
+    },
+    {
+     "id": 1031,
+     "name": "Temporal pole",
+     "side": "right"
+    },
+    {
+     "id": 1032,
+     "name": "Occipital pole",
+     "side": "right"
+    },
+    {
+     "id": 1033,
+     "name": "Central sulcus",
+     "side": "right"
+    },
+    {
+     "id": 1034,
+     "name": "Parieto-occipital sulcus",
+     "side": "right"
+    },
+    {
+     "id": 1035,
+     "name": "Subparietal sulcus",
+     "side": "right"
+    },
+    {
+     "id": 1036,
+     "name": "Cingulate sulcus (Marginal part)",
+     "side": "right"
+    },
+    {
+     "id": 1037,
+     "name": "Circular sulcus of insula",
+     "side": "right"
+    },
+    {
+     "id": 1038,
+     "name": "Collateral sulcus",
+     "side": "right"
+    },
+    {
+     "id": 1039,
+     "name": "Anterior occipital sulcus",
+     "side": "right"
+    },
+    {
+     "id": 1040,
+     "name": "Opercular part of inferior frontal gyrus",
+     "side": "right"
+    },
+    {
+     "id": 1041,
+     "name": "Orbital part of inferior frontal gyrus",
+     "side": "right"
+    },
+    {
+     "id": 1042,
+     "name": "Triangular part of inferior frontal gyrus",
+     "side": "right"
+    },
+    {
+     "id": 1043,
+     "name": "Orbital gyri (Frontomarginal gyrus and sulcus)",
+     "side": "right"
+    },
+    {
+     "id": 1044,
+     "name": "Paracentral gyrus and sulcus",
+     "side": "right"
+    },
+    {
+     "id": 1045,
+     "name": "Transverse frontopolar gyrus and sulcus",
+     "side": "right"
+    },
+    {
+     "id": 1046,
+     "name": "Straight gyrus (Gyrus rectus)",
+     "side": "right"
+    },
+    {
+     "id": 1047,
+     "name": "Lat_Fis-ant-Vertical",
+     "side": "right"
+    },
+    {
+     "id": 1048,
+     "name": "Inferior frontal sulcus",
+     "side": "right"
+    },
+    {
+     "id": 1049,
+     "name": "Middle frontal gyrus",
+     "side": "right"
+    },
+    {
+     "id": 1050,
+     "name": "Orbital gyri",
+     "side": "right"
+    },
+    {
+     "id": 1051,
+     "name": "Precentral gyrus",
+     "side": "right"
+    },
+    {
+     "id": 1052,
+     "name": "Superior frontal gyrus",
+     "side": "right"
+    },
+    {
+     "id": 1053,
+     "name": "Superior frontal sulcus",
+     "side": "right"
+    },
+    {
+     "id": 1054,
+     "name": "Paracentral sulcus",
+     "side": "right"
+    },
+    {
+     "id": 1055,
+     "name": "Orbital sulci (H-shaped orbital sulci)",
+     "side": "right"
+    },
+    {
+     "id": 1056,
+     "name": "Orbital sulci (Lateral Orbital sulcus)",
+     "side": "right"
+    },
+    {
+     "id": 1057,
+     "name": "Olfactory sulcus",
+     "side": "right"
+    },
+    {
+     "id": 1058,
+     "name": "Precentral sulcus (inferior part)",
+     "side": "right"
+    },
+    {
+     "id": 1059,
+     "name": "Precentral sulcus (Superior part)",
+     "side": "right"
+    },
+    {
+     "id": 1060,
+     "name": "Angular gyrus",
+     "side": "right"
+    },
+    {
+     "id": 1061,
+     "name": "Supramarginal gyrus",
+     "side": "right"
+    },
+    {
+     "id": 1062,
+     "name": "Postcentral gyrus",
+     "side": "right"
+    },
+    {
+     "id": 1063,
+     "name": "Postcentral sulcus",
+     "side": "right"
+    },
+    {
+     "id": 1064,
+     "name": "Precuneus",
+     "side": "right"
+    },
+    {
+     "id": 1065,
+     "name": "Superior parietal lobule",
+     "side": "right"
+    },
+    {
+     "id": 1066,
+     "name": "Intraparietal sulcus",
+     "side": "right"
+    },
+    {
+     "id": 1067,
+     "name": "Inferior occipital gyrus and sulcus",
+     "side": "right"
+    },
+    {
+     "id": 1068,
+     "name": "Lingual gyrus",
+     "side": "right"
+    },
+    {
+     "id": 1069,
+     "name": "Lateral occipital gyrus (Middle occipital gyrus)",
+     "side": "right"
+    },
+    {
+     "id": 1070,
+     "name": "Calcarine sulcus",
+     "side": "right"
+    },
+    {
+     "id": 1071,
+     "name": "Cuneus",
+     "side": "right"
+    },
+    {
+     "id": 1072,
+     "name": "Superior occipital gyri",
+     "side": "right"
+    },
+    {
+     "id": 1073,
+     "name": "Lunate sulcus",
+     "side": "right"
+    },
+    {
+     "id": 1074,
+     "name": "Transverse occipital sulcus",
+     "side": "right"
+    },
+    {
+     "id": 1075,
+     "name": "Transverse temporal gyri",
+     "side": "right"
+    },
+    {
+     "id": 1076,
+     "name": "Temporal plane",
+     "side": "right"
+    },
+    {
+     "id": 1077,
+     "name": "Superior temporal gyrus (Lateral part)",
+     "side": "right"
+    },
+    {
+     "id": 1078,
+     "name": "Lateral occipitotemporal gyrus",
+     "side": "right"
+    },
+    {
+     "id": 1079,
+     "name": "Medial occipitotemporal gyrus (Parahippocampal)",
+     "side": "right"
+    },
+    {
+     "id": 1080,
+     "name": "Inferior temporal sulcus",
+     "side": "right"
+    },
+    {
+     "id": 1081,
+     "name": "Inferior temporal gyrus",
+     "side": "right"
+    },
+    {
+     "id": 1082,
+     "name": "Middle temporal gyrus",
+     "side": "right"
+    },
+    {
+     "id": 1083,
+     "name": "Superior temporal sulcus",
+     "side": "right"
+    },
+    {
+     "id": 1084,
+     "name": "Occipitotemporal sulcus (Lateral part)",
+     "side": "right"
+    },
+    {
+     "id": 1085,
+     "name": "Insula (Subcentral gyrus and ant. and post. sulci)",
+     "side": "right"
+    },
+    {
+     "id": 1086,
+     "name": "Cingulate gyrus and sulcus (Middle anterior part)",
+     "side": "right"
+    },
+    {
+     "id": 1087,
+     "name": "Cingulate gyrus and sulcus (Middle posterior part)",
+     "side": "right"
+    },
+    {
+     "id": 1088,
+     "name": "Cingulate gyrus and sulcus (Posterior dorsal part)",
+     "side": "right"
+    },
+    {
+     "id": 1089,
+     "name": "Cingulate gyrus (Posteroventral part)",
+     "side": "right"
+    },
+    {
+     "id": 1090,
+     "name": "White matter of telencephalon",
+     "side": "right"
+    },
+    {
+     "id": 1091,
+     "name": "Lat_Fis-ant-Horizont",
+     "side": "right"
+    },
+    {
+     "id": 1092,
+     "name": "Lat_Fis-post",
+     "side": "right"
+    },
+    {
+     "id": 1093,
+     "name": "Posterior transverse collateral sulcus",
+     "side": "right"
+    },
+    {
+     "id": 1094,
+     "name": "Sulcus interm_prim-Jensen",
+     "side": "right"
+    },
+    {
+     "id": 1095,
+     "name": "Wing of central lobule",
+     "side": "right"
+    },
+    {
+     "id": 1096,
+     "name": "Tonsil of cerebellum",
+     "side": "right"
+    },
+    {
+     "id": 1097,
+     "name": "Superior semilunar lobule",
+     "side": "right"
+    },
+    {
+     "id": 1098,
+     "name": "Superior cerebellar peduncle",
+     "side": "right"
+    },
+    {
+     "id": 1099,
+     "name": "Posterior quadrangular lobule",
+     "side": "right"
+    },
+    {
+     "id": 1100,
+     "name": "Peduncle of flocculus",
+     "side": "right"
+    },
+    {
+     "id": 1101,
+     "name": "Inferior semilunar lobule",
+     "side": "right"
+    },
+    {
+     "id": 1102,
+     "name": "Gracile lobule",
+     "side": "right"
+    },
+    {
+     "id": 1103,
+     "name": "Flocculus",
+     "side": "right"
+    },
+    {
+     "id": 1104,
+     "name": "Biventral lobule",
+     "side": "right"
+    },
+    {
+     "id": 1105,
+     "name": "Anterior quadrangular lobule",
+     "side": "right"
+    },
+    {
+     "id": 1106,
+     "name": "Tentorium cerebelli",
+     "side": "left"
+    },
+    {
+     "id": 1107,
+     "name": "Zonular fibres",
+     "side": "right"
+    },
+    {
+     "id": 1108,
+     "name": "Zonular fibres",
+     "side": "left"
+    },
+    {
+     "id": 1125,
+     "name": "Nucleus of trochlear nerve",
+     "side": "left"
+    },
+    {
+     "id": 1126,
+     "name": "Nucleus of trochlear nerve",
+     "side": "right"
+    },
+    {
+     "id": 1129,
+     "name": "Inferior salivatory nucleus",
+     "side": "right"
+    },
+    {
+     "id": 1131,
+     "name": "Posterior nucleus of vagus nerve",
+     "side": "left"
+    },
+    {
+     "id": 1132,
+     "name": "Nucleus of hypoglossal nerve",
+     "side": "left"
+    },
+    {
+     "id": 1133,
+     "name": "Posterior nucleus of vagus nerve",
+     "side": "right"
+    },
+    {
+     "id": 1134,
+     "name": "Nucleus of hypoglossal nerve",
+     "side": "right"
+    },
+    {
+     "id": 1135,
+     "name": "Nucleus ambiguus",
+     "side": "right"
+    },
+    {
+     "id": 1136,
+     "name": "Nucleus ambiguus",
+     "side": "left"
+    },
+    {
+     "id": 1137,
+     "name": "Medulla oblongata",
+     "side": "right"
+    },
+    {
+     "id": 1138,
+     "name": "Inferior salivatory nucleus",
+     "side": "left"
+    }
+   ],
+   "triangles": 15960,
+   "ranges": [
+    [
+     46152,
+     144
+    ],
+    [
+     47166,
+     7755
+    ],
+    [
+     54949,
+     390
+    ],
+    [
+     55353,
+     1570
+    ],
+    [
+     58435,
+     5933
+    ],
+    [
+     66533,
+     28
+    ],
+    [
+     66589,
+     14
+    ],
+    [
+     66617,
+     126
+    ]
+   ]
+  },
+  "spinal_cord": {
+   "name": "Spinal cord",
+   "parts": [
+    {
+     "id": 840,
+     "name": "Spinal dura",
+     "side": "center"
+    },
+    {
+     "id": 1139,
+     "name": "White matter of spinal cord",
+     "side": "center"
+    },
+    {
+     "id": 1140,
+     "name": "Gracile fasciculus",
+     "side": "center"
+    },
+    {
+     "id": 1141,
+     "name": "Cuneate fasciculus",
+     "side": "center"
+    },
+    {
+     "id": 1142,
+     "name": "Central canal",
+     "side": "center"
+    },
+    {
+     "id": 1144,
+     "name": "Intermediomedial nucleus",
+     "side": "center"
+    },
+    {
+     "id": 1145,
+     "name": "Nucleus proprius",
+     "side": "center"
+    },
+    {
+     "id": 1146,
+     "name": "Intermediolateral nucleus",
+     "side": "center"
+    },
+    {
+     "id": 1147,
+     "name": "Spinal reticular process",
+     "side": "center"
+    },
+    {
+     "id": 1148,
+     "name": "Lateral corticospinal tract",
+     "side": "center"
+    },
+    {
+     "id": 1149,
+     "name": "Rubrospinal tract",
+     "side": "center"
+    },
+    {
+     "id": 1150,
+     "name": "Lateral reticulospinal tract",
+     "side": "center"
+    },
+    {
+     "id": 1152,
+     "name": "Medial reticulospinal tract",
+     "side": "center"
+    },
+    {
+     "id": 1153,
+     "name": "Anterior corticospinal tract",
+     "side": "center"
+    },
+    {
+     "id": 1154,
+     "name": "Anterior spinothalamic tract",
+     "side": "center"
+    },
+    {
+     "id": 1155,
+     "name": "Lateral spinothalamic tract",
+     "side": "center"
+    },
+    {
+     "id": 1156,
+     "name": "Posterolateral tract",
+     "side": "center"
+    },
+    {
+     "id": 1157,
+     "name": "Posterior spinocerebellar tract",
+     "side": "center"
+    },
+    {
+     "id": 1158,
+     "name": "Anterior spinocerebellar tract",
+     "side": "center"
+    },
+    {
+     "id": 1159,
+     "name": "Tectospinal tract",
+     "side": "center"
+    },
+    {
+     "id": 1160,
+     "name": "Lateral intermediate substance",
+     "side": "center"
+    },
+    {
+     "id": 1161,
+     "name": "Posterior fasciculus proprius",
+     "side": "center"
+    },
+    {
+     "id": 1162,
+     "name": "Lateral fasciculus proprius",
+     "side": "center"
+    },
+    {
+     "id": 1163,
+     "name": "Posterior horn of spinal cord",
+     "side": "center"
+    },
+    {
+     "id": 1164,
+     "name": "Anterior fasciculus proprius",
+     "side": "center"
+    },
+    {
+     "id": 1165,
+     "name": "Anterior horn of spinal cord",
+     "side": "center"
+    },
+    {
+     "id": 1166,
+     "name": "Spinotectal tract",
+     "side": "center"
+    }
+   ],
+   "triangles": 1306,
+   "ranges": [
+    [
+     46296,
+     870
+    ],
+    [
+     66743,
+     62
+    ],
+    [
+     66821,
+     112
+    ],
+    [
+     66947,
+     262
+    ]
+   ]
+  },
+  "sense_organ": {
+   "name": "Ear or tear apparatus",
+   "parts": [
+    {
+     "id": 965,
+     "name": "Vestibular nuclei",
+     "side": "left"
+    },
+    {
+     "id": 966,
+     "name": "Vestibular nuclei",
+     "side": "right"
+    },
+    {
+     "id": 976,
+     "name": "Anterior cochlear nucleus",
+     "side": "left"
+    },
+    {
+     "id": 988,
+     "name": "Cochlear nerve",
+     "side": "center"
+    },
+    {
+     "id": 991,
+     "name": "Lacrimal gland",
+     "side": "right"
+    },
+    {
+     "id": 992,
+     "name": "Lacrimal gland",
+     "side": "left"
+    },
+    {
+     "id": 993,
+     "name": "Ampulla of lacrimal canaliculus",
+     "side": "right"
+    },
+    {
+     "id": 994,
+     "name": "Lacrimal canaliculus",
+     "side": "right"
+    },
+    {
+     "id": 995,
+     "name": "Ampulla of lacrimal canaliculus",
+     "side": "left"
+    },
+    {
+     "id": 996,
+     "name": "Lacrimal canaliculus",
+     "side": "left"
+    },
+    {
+     "id": 997,
+     "name": "Lacrimal sac",
+     "side": "right"
+    },
+    {
+     "id": 998,
+     "name": "Lacrimal sac",
+     "side": "left"
+    },
+    {
+     "id": 999,
+     "name": "Nasolacrimal duct",
+     "side": "right"
+    },
+    {
+     "id": 1000,
+     "name": "Nasolacrimal duct",
+     "side": "left"
+    },
+    {
+     "id": 1003,
+     "name": "Tympanic membrane",
+     "side": "right"
+    },
+    {
+     "id": 1004,
+     "name": "Tympanic membrane",
+     "side": "left"
+    },
+    {
+     "id": 1005,
+     "name": "Vestibule",
+     "side": "right"
+    },
+    {
+     "id": 1006,
+     "name": "Vestibule",
+     "side": "left"
+    },
+    {
+     "id": 1007,
+     "name": "Cochlea",
+     "side": "right"
+    },
+    {
+     "id": 1008,
+     "name": "Cochlea",
+     "side": "left"
+    },
+    {
+     "id": 1009,
+     "name": "Auditory tube",
+     "side": "right"
+    },
+    {
+     "id": 1010,
+     "name": "Auditory tube",
+     "side": "left"
+    },
+    {
+     "id": 1127,
+     "name": "Anterior cochlear nucleus",
+     "side": "right"
+    },
+    {
+     "id": 1128,
+     "name": "Posterior cochlear nucleus",
+     "side": "left"
+    },
+    {
+     "id": 1130,
+     "name": "Posterior cochlear nucleus",
+     "side": "right"
+    },
+    {
+     "id": 1143,
+     "name": "Medial vestibulospinal tract",
+     "side": "center"
+    },
+    {
+     "id": 1151,
+     "name": "Lateral vestibulospinal tract",
+     "side": "center"
+    }
+   ],
+   "triangles": 1568,
+   "ranges": [
+    [
+     54921,
+     28
+    ],
+    [
+     55339,
+     14
+    ],
+    [
+     56923,
+     30
+    ],
+    [
+     56981,
+     986
+    ],
+    [
+     57997,
+     438
+    ],
+    [
+     66561,
+     28
+    ],
+    [
+     66603,
+     14
+    ],
+    [
+     66805,
+     16
+    ],
+    [
+     66933,
+     14
+    ]
+   ]
+  },
+  "nerve": {
+   "name": "Nerve",
+   "parts": [
+    {
+     "id": 989,
+     "name": "Ganglia of sympathetic trunk",
+     "side": "right"
+    },
+    {
+     "id": 990,
+     "name": "Ganglia of sympathetic trunk",
+     "side": "left"
+    },
+    {
+     "id": 1167,
+     "name": "Spinal ganglion",
+     "side": "right"
+    },
+    {
+     "id": 1168,
+     "name": "Spinal ganglion",
+     "side": "left"
+    }
+   ],
+   "triangles": 54,
+   "ranges": [
+    [
+     56953,
+     28
+    ],
+    [
+     67209,
+     26
+    ]
+   ]
+  },
+  "eye": {
+   "name": "Eye",
+   "parts": [
+    {
+     "id": 1001,
+     "name": "Suspensory ligament of eyeball",
+     "side": "right"
+    },
+    {
+     "id": 1002,
+     "name": "Suspensory ligament of eyeball",
+     "side": "left"
+    },
+    {
+     "id": 1109,
+     "name": "Vitreous body",
+     "side": "right"
+    },
+    {
+     "id": 1110,
+     "name": "Vitreous body",
+     "side": "left"
+    },
+    {
+     "id": 1111,
+     "name": "Retina",
+     "side": "right"
+    },
+    {
+     "id": 1112,
+     "name": "Retina",
+     "side": "left"
+    },
+    {
+     "id": 1113,
+     "name": "Sclera",
+     "side": "right"
+    },
+    {
+     "id": 1114,
+     "name": "Sclera",
+     "side": "left"
+    },
+    {
+     "id": 1115,
+     "name": "Lens",
+     "side": "right"
+    },
+    {
+     "id": 1116,
+     "name": "Lens",
+     "side": "left"
+    },
+    {
+     "id": 1117,
+     "name": "Iris",
+     "side": "right"
+    },
+    {
+     "id": 1118,
+     "name": "Iris",
+     "side": "left"
+    },
+    {
+     "id": 1119,
+     "name": "Cornea",
+     "side": "right"
+    },
+    {
+     "id": 1120,
+     "name": "Cornea",
+     "side": "left"
+    },
+    {
+     "id": 1121,
+     "name": "Anterior segment of eyeball",
+     "side": "right"
+    },
+    {
+     "id": 1122,
+     "name": "Anterior segment of eyeball",
+     "side": "left"
+    },
+    {
+     "id": 1123,
+     "name": "Anterior chamber of eyeball",
+     "side": "right"
+    },
+    {
+     "id": 1124,
+     "name": "Anterior chamber of eyeball",
+     "side": "left"
+    }
+   ],
+   "triangles": 2195,
+   "ranges": [
+    [
+     57967,
+     30
+    ],
+    [
+     64368,
+     2165
+    ]
+   ]
+  },
+  "mouth_nose": {
+   "name": "Mouth and nose lining",
+   "parts": [
+    {
+     "id": 1169,
+     "name": "Uvula of palate",
+     "side": "center"
+    },
+    {
+     "id": 1241,
+     "name": "Mucosa of nasal cavity",
+     "side": "center"
+    },
+    {
+     "id": 1243,
+     "name": "Soft palate",
+     "side": "center"
+    }
+   ],
+   "triangles": 82,
+   "ranges": [
+    [
+     67235,
+     14
+    ],
+    [
+     79854,
+     52
+    ],
+    [
+     79921,
+     16
+    ]
+   ]
+  },
+  "gingiva": {
+   "name": "Gum (gingiva)",
+   "parts": [
+    {
+     "id": 1170,
+     "name": "Gingiva",
+     "side": "center"
+    }
+   ],
+   "triangles": 108,
+   "ranges": [
+    [
+     67249,
+     108
+    ]
+   ]
+  },
+  "tongue": {
+   "name": "Tongue",
+   "parts": [
+    {
+     "id": 1179,
+     "name": "Tongue",
+     "side": "center"
+    }
+   ],
+   "triangles": 102,
+   "ranges": [
+    [
+     67686,
+     102
+    ]
+   ]
+  },
+  "pharynx": {
+   "name": "Pharynx",
+   "parts": [
+    {
+     "id": 1180,
+     "name": "Pharynx.j",
+     "side": "center"
+    },
+    {
+     "id": 1239,
+     "name": "Oropharynx",
+     "side": "center"
+    },
+    {
+     "id": 1240,
+     "name": "Nasopharynx",
+     "side": "center"
+    },
+    {
+     "id": 1242,
+     "name": "Laryngopharynx",
+     "side": "center"
+    }
+   ],
+   "triangles": 168,
+   "ranges": [
+    [
+     67788,
+     2
+    ],
+    [
+     79703,
+     151
+    ],
+    [
+     79906,
+     15
+    ]
+   ]
+  },
+  "stomach": {
+   "name": "Stomach",
+   "parts": [
+    {
+     "id": 1181,
+     "name": "Stomach",
+     "side": "center"
+    }
+   ],
+   "triangles": 306,
+   "ranges": [
+    [
+     67790,
+     306
+    ]
+   ]
+  },
+  "small_intestine": {
+   "name": "Small intestine",
+   "parts": [
+    {
+     "id": 1182,
+     "name": "Duodenum",
+     "side": "center"
+    }
+   ],
+   "triangles": 117,
+   "ranges": [
+    [
+     68096,
+     117
+    ]
+   ]
+  },
+  "large_intestine": {
+   "name": "Large intestine",
+   "parts": [
+    {
+     "id": 1183,
+     "name": "Vermiform appendix",
+     "side": "center"
+    },
+    {
+     "id": 1184,
+     "name": "Free taenia",
+     "side": "center"
+    },
+    {
+     "id": 1185,
+     "name": "Mesocolic taenia",
+     "side": "center"
+    },
+    {
+     "id": 1186,
+     "name": "Omental taenia",
+     "side": "center"
+    },
+    {
+     "id": 1187,
+     "name": "Sigmoid colon",
+     "side": "center"
+    },
+    {
+     "id": 1188,
+     "name": "Ascending colon",
+     "side": "center"
+    },
+    {
+     "id": 1189,
+     "name": "Descending colon",
+     "side": "center"
+    },
+    {
+     "id": 1190,
+     "name": "Transverse colon",
+     "side": "center"
+    },
+    {
+     "id": 1224,
+     "name": "Mesocolon",
+     "side": "center"
+    },
+    {
+     "id": 1225,
+     "name": "Meso-appendix",
+     "side": "center"
+    }
+   ],
+   "triangles": 1132,
+   "ranges": [
+    [
+     68213,
+     1052
+    ],
+    [
+     76940,
+     80
+    ]
+   ]
+  },
+  "liver": {
+   "name": "Liver",
+   "parts": [
+    {
+     "id": 1191,
+     "name": "Left posterior lateral segment of liver (II)",
+     "side": "center"
+    },
+    {
+     "id": 1192,
+     "name": "Left anterior lateral segment of liver (III)",
+     "side": "center"
+    },
+    {
+     "id": 1193,
+     "name": "Left medial segment of liver (IV)",
+     "side": "center"
+    },
+    {
+     "id": 1194,
+     "name": "Anterior medial segment of liver (V)",
+     "side": "center"
+    },
+    {
+     "id": 1195,
+     "name": "Anterior lateral segment of liver (VI)",
+     "side": "center"
+    },
+    {
+     "id": 1196,
+     "name": "Posterior lateral segment of liver (VII)",
+     "side": "center"
+    },
+    {
+     "id": 1197,
+     "name": "Posterior segment of liver (I)",
+     "side": "center"
+    },
+    {
+     "id": 1198,
+     "name": "Posterior medial segment of liver (VIII)",
+     "side": "center"
+    },
+    {
+     "id": 1199,
+     "name": "Liver",
+     "side": "center"
+    }
+   ],
+   "triangles": 2652,
+   "ranges": [
+    [
+     69265,
+     2652
+    ]
+   ]
+  },
+  "gallbladder": {
+   "name": "Gallbladder",
+   "parts": [
+    {
+     "id": 1200,
+     "name": "Gallbladder",
+     "side": "center"
+    }
+   ],
+   "triangles": 66,
+   "ranges": [
+    [
+     71917,
+     66
+    ]
+   ]
+  },
+  "pancreas": {
+   "name": "Pancreas",
+   "parts": [
+    {
+     "id": 1201,
+     "name": "Pancreas",
+     "side": "center"
+    }
+   ],
+   "triangles": 100,
+   "ranges": [
+    [
+     71983,
+     100
+    ]
+   ]
+  },
+  "epiglottis": {
+   "name": "Epiglottis",
+   "parts": [
+    {
+     "id": 1202,
+     "name": "Epiglottis",
+     "side": "center"
+    }
+   ],
+   "triangles": 16,
+   "ranges": [
+    [
+     72083,
+     16
+    ]
+   ]
+  },
+  "lung": {
+   "name": "Lung",
+   "parts": [
+    {
+     "id": 1204,
+     "name": "Superior lobe of right lung",
+     "side": "center"
+    },
+    {
+     "id": 1205,
+     "name": "Middle lobe of right lung",
+     "side": "center"
+    },
+    {
+     "id": 1206,
+     "name": "Inferior lobe of right lung",
+     "side": "center"
+    },
+    {
+     "id": 1207,
+     "name": "Superior lobe of left lung",
+     "side": "center"
+    },
+    {
+     "id": 1208,
+     "name": "Inferior lobe of left lung",
+     "side": "center"
+    },
+    {
+     "id": 1238,
+     "name": "Pleura",
+     "side": "center"
+    }
+   ],
+   "triangles": 4773,
+   "ranges": [
+    [
+     72156,
+     2677
+    ],
+    [
+     77607,
+     2096
+    ]
+   ]
+  },
+  "kidney": {
+   "name": "Kidney",
+   "parts": [
+    {
+     "id": 1209,
+     "name": "Kidney",
+     "side": "left"
+    },
+    {
+     "id": 1210,
+     "name": "Kidney",
+     "side": "right"
+    },
+    {
+     "id": 1212,
+     "name": "Renal pelvis",
+     "side": "left"
+    },
+    {
+     "id": 1213,
+     "name": "Renal pelvis",
+     "side": "right"
+    }
+   ],
+   "triangles": 329,
+   "ranges": [
+    [
+     74833,
+     232
+    ],
+    [
+     75413,
+     97
+    ]
+   ]
+  },
+  "urinary_bladder": {
+   "name": "Urinary bladder",
+   "parts": [
+    {
+     "id": 1211,
+     "name": "Urinary bladder",
+     "side": "center"
+    }
+   ],
+   "triangles": 348,
+   "ranges": [
+    [
+     75065,
+     348
+    ]
+   ]
+  },
+  "testis": {
+   "name": "Testis",
+   "parts": [
+    {
+     "id": 1214,
+     "name": "Testis",
+     "side": "right"
+    },
+    {
+     "id": 1215,
+     "name": "Testis",
+     "side": "left"
+    }
+   ],
+   "triangles": 452,
+   "ranges": [
+    [
+     75510,
+     452
+    ]
+   ]
+  },
+  "epididymis": {
+   "name": "Epididymis",
+   "parts": [
+    {
+     "id": 1216,
+     "name": "Epididymis",
+     "side": "right"
+    },
+    {
+     "id": 1217,
+     "name": "Epididymis",
+     "side": "left"
+    }
+   ],
+   "triangles": 128,
+   "ranges": [
+    [
+     75962,
+     128
+    ]
+   ]
+  },
+  "seminal_gland": {
+   "name": "Seminal gland (vesicle)",
+   "parts": [
+    {
+     "id": 1218,
+     "name": "Seminal gland",
+     "side": "right"
+    },
+    {
+     "id": 1219,
+     "name": "Seminal gland",
+     "side": "left"
+    }
+   ],
+   "triangles": 60,
+   "ranges": [
+    [
+     76090,
+     60
+    ]
+   ]
+  },
+  "prostate": {
+   "name": "Prostate",
+   "parts": [
+    {
+     "id": 1220,
+     "name": "Prostate",
+     "side": "center"
+    }
+   ],
+   "triangles": 400,
+   "ranges": [
+    [
+     76150,
+     400
+    ]
+   ]
+  },
+  "penis": {
+   "name": "Penis",
+   "parts": [
+    {
+     "id": 1221,
+     "name": "Glans penis",
+     "side": "center"
+    },
+    {
+     "id": 1222,
+     "name": "Corpus cavernosum of penis",
+     "side": "center"
+    },
+    {
+     "id": 1223,
+     "name": "Corpus spongiosum of penis",
+     "side": "center"
+    }
+   ],
+   "triangles": 390,
+   "ranges": [
+    [
+     76550,
+     390
+    ]
+   ]
+  },
+  "peritoneum": {
+   "name": "Peritoneum, omentum or mesentery",
+   "parts": [
+    {
+     "id": 1226,
+     "name": "Greater omentum",
+     "side": "center"
+    },
+    {
+     "id": 1227,
+     "name": "Lesser omentum",
+     "side": "center"
+    }
+   ],
+   "triangles": 435,
+   "ranges": [
+    [
+     77020,
+     435
+    ]
+   ]
+  },
+  "pituitary": {
+   "name": "Pituitary gland (hypophysis)",
+   "parts": [
+    {
+     "id": 1228,
+     "name": "Adenohypophysis",
+     "side": "center"
+    },
+    {
+     "id": 1229,
+     "name": "Neurohypophysis",
+     "side": "center"
+    }
+   ],
+   "triangles": 46,
+   "ranges": [
+    [
+     77455,
+     46
+    ]
+   ]
+  },
+  "thyroid": {
+   "name": "Thyroid gland",
+   "parts": [
+    {
+     "id": 1230,
+     "name": "Thyroid gland",
+     "side": "center"
+    }
+   ],
+   "triangles": 16,
+   "ranges": [
+    [
+     77501,
+     16
+    ]
+   ]
+  },
+  "parathyroid": {
+   "name": "Parathyroid gland",
+   "parts": [
+    {
+     "id": 1231,
+     "name": "Inferior parathyroid gland",
+     "side": "right"
+    },
+    {
+     "id": 1232,
+     "name": "Superior parathyroid gland",
+     "side": "right"
+    },
+    {
+     "id": 1233,
+     "name": "Inferior parathyroid gland",
+     "side": "left"
+    },
+    {
+     "id": 1234,
+     "name": "Superior parathyroid gland",
+     "side": "left"
+    }
+   ],
+   "triangles": 32,
+   "ranges": [
+    [
+     77517,
+     32
+    ]
+   ]
+  },
+  "adrenal_gland": {
+   "name": "Suprarenal (adrenal) gland",
+   "parts": [
+    {
+     "id": 1235,
+     "name": "Suprarenal gland",
+     "side": "left"
+    },
+    {
+     "id": 1236,
+     "name": "Suprarenal gland",
+     "side": "right"
+    }
+   ],
+   "triangles": 44,
+   "ranges": [
+    [
+     77549,
+     44
+    ]
+   ]
+  },
+  "pineal_gland": {
+   "name": "Pineal gland",
+   "parts": [
+    {
+     "id": 1237,
+     "name": "Pineal gland",
+     "side": "center"
+    }
+   ],
+   "triangles": 14,
+   "ranges": [
+    [
+     77593,
+     14
+    ]
+   ]
+  }
+ }
+}

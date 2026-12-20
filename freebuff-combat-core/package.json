@@ -1,0 +1,22 @@
+{
+  "name": "freebuff-combat-core",
+  "version": "1.0.0",
+  "description": "Self-contained core hit reaction, active ragdoll, skeleton rig, hit detection and gore systems (15-body humanoid, Rapier + three.js).",
+  "type": "module",
+  "main": "index.js",
+  "exports": {
+    ".": "./index.js",
+    "./core": "./CoreRagdoll/index.js",
+    "./hit": "./HitDetection/index.js",
+    "./gore": "./GoreSystem/index.js",
+    "./rig": "./RigMapping/index.js"
+  },
+  "peerDependencies": {
+    "@dimforge/rapier3d-compat": ">=0.11",
+    "three": ">=0.150"
+  },
+  "scripts": {
+    "test": "node test/smoke_test.mjs"
+  },
+  "license": "ISC"
+}

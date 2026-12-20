@@ -1,0 +1,21 @@
+# v22 manifest (skin/cloth clipping, hands + fingers, organ pull, wall/ceiling blood)
+
+- bundle sha256: b66fd105a1080930dde81a175d7a4dfb7ac6f88d5dd8990c0f3b1922c1e2cd94
+- baked asset: `game/assets/npc_dummy.glb` 3,928,208 bytes (re-baked by `work/v20_bake_dummy.py`); skin now 13,683 verts / 22,060 tris; 7 cloth prims (2,844 verts each, index subsets, one shared vertex buffer).
+- files changed:
+  - `work/v20_bake_dummy.py`: finger parts (`skin_finger*`, `skeleton_finger*`) get their add-on node world transform before `xf()` (they were stored in finger-bone local space, so all 30 finger meshes sat near the origin -> "fingers flying away / stuck far from his hands"); `SKIN` now includes `skin_hand_L/R` (270 verts) so the palm + wrist exists.
+  - `src/npcActor.js`: `_clothVerts(k)` (unique index verts per cloth panel); `_buildSkinMask` / `_skinMaskUpdate` / `skinMaskSummary` (covered body skin pushed inward along its normals while the garment panel is worn; restored on tear / cloth off); pull depths sleeve 0.030, shorts 0.030, torso 0.020, hood 0.016; cloth pull; hammer fracture block; slash/hammer `sprayN` + `blood.spray` calls. `_transferClothWeights` stays in the file but is OFF (`_clothWeightMoved = 0`): nearest-skin copying (free or arm-only) twisted the sleeves, the authored bake weights stay.
+  - `src/bloodFlow.js`: `spray(origin, dir, {count, speed, spread, volML, tone, up, grace})`; arterial spurt speed and upward bias raised.
+  - `src/main.js`: `__game.sprayBlood`, `__game.skinMask`, `floorPaint()` hooks; (v21 GRIP_FIX / handMount unchanged).
+- dev checks (synthetic tracked hands, headless Chrome on dev server):
+  - fingers: skin min Y = 0 (no verts on the floor); skinned finger verts all within 0.22 m of hand bones; palms present on both hands.
+  - skin mask active on all 7 panels: 2,580 skin verts (sleeve L 451, torso 699, sleeve R 429, shorts hip 230, leg L 104, leg R 114, hood 553); releases clean on tear/cloth off.
+  - organ pull end-to-end: heart stab -> chest opening odds heart 0.351 -> grab -> pull -> organ out, removed, dropped, face terror 0.99, wide eyes 0.99, mouth open, squelch/pop/scream sounds; belly slash (low, speed 5.5) -> torn + lowBias, small_intestine odds 0.685 -> 0.748; rope 0.30 -> 3.47 m, release hangs at floor point, re-grab at floor end resumes, pulled to 5.5 m -> full length out, ropesDone 1, organsOut 2.
+  - wall/ceiling blood: `g.sprayBlood(origin, dir, opts)` 42 drops -> 26 wall hits; floorPaint wallOps 15, ceilingOps 11, doorOps 1; ceiling splats visible (`previews/v22_ceiling_blood.png`).
+  - live guard stance (2 s after reset): both hands up with palm + fingers attached, fingers follow the hand bones (no floating finger cluster).
+- previews: `previews/v22_before_clip.png`, `v22_fingers_fixed.png`, `v22_after_clip_zooms.png`, `v22_after_clip_34.png`, `v22_after_clip_zoom.png`, `v22_cloth_weights_back.png`, `v22_after_clip_34b.png`, `v22_ceiling_blood.png`, `v22_hands_fixed_34.png`, `v22_hands_closeup.png`, `v22_guard_hands2.png` (authored weights, live guard), `v22_guard_hands4.png`, `v22_guard_hand_zoom.png`.
+- known remaining gaps:
+  - in the live guard pose (elbows bent hard) the elbow skin still peeks out at the sleeve cuff rim (short sleeve ends at the elbow; the sleeve is a separate panel and opens a seam gap at the armpit when the arm lifts high). Rest pose and calm stances are clean.
+  - first ~0.4 s after reset the arms blend from the guard spawn to the relaxed hang, hands pass in front of the shorts.
+  - no local flaying / chip-away of muscle, fat or organs yet.
+  - not checked on a real Quest 3S headset.

@@ -1,0 +1,179 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1, maximum-scale=1, user-scalable=no, viewport-fit=cover">
+  <meta name="theme-color" content="#06070a">
+  <title>THE CELL — VR Anatomy Combat Test</title>
+  <style>
+    :root { --ink: #ece9e2; --dim: #8d95a5; --accent: #ffb38a; --hot: #ff5a52; --warn: #ffb020; --ok: #7fe0a0; }
+    * { box-sizing: border-box; }
+    html, body { margin: 0; height: 100%; background: #06070a; color: var(--ink); overflow: hidden;
+      font-family: ui-sans-serif, system-ui, -apple-system, "Segoe UI", Roboto, sans-serif; }
+    #view { display: block; width: 100vw; height: 100vh; touch-action: none; }
+    .panel { position: fixed; border-radius: 10px; background: rgba(9, 11, 15, 0.80);
+      border: 1px solid rgba(255, 255, 255, 0.10); backdrop-filter: blur(6px); }
+    #hud { left: 14px; top: 12px; width: min(390px, 46vw); padding: 10px 13px; font-size: 12.5px; line-height: 1.45; }
+    #hud .lbl { color: var(--accent); font-size: 10.5px; font-weight: 700; letter-spacing: 0.09em; margin-top: 6px; }
+    #hud .lbl:first-child { margin-top: 0; }
+    #hud .val { font-size: 14px; font-weight: 700; }
+    #hud .val.hi { color: #ffd166; }
+    #hud .val.dim { color: var(--dim); font-weight: 500; font-size: 12.5px; }
+    #hud .code { color: var(--dim); font-size: 11px; font-style: italic; }
+    #hud .dim { color: var(--dim); font-weight: 500; }
+    #hud .eff { margin-top: 5px; font-weight: 700; font-size: 12.5px; }
+    #hud .eff.bad { color: var(--hot); }
+    #hud .eff.ok { color: var(--ok); }
+    #hud .state { margin-top: 8px; padding-top: 7px; border-top: 1px solid rgba(255,255,255,0.10); font-weight: 700; }
+    #hud .state.ok { color: var(--ok); } #hud .state.warn { color: var(--warn); } #hud .state.bad { color: var(--hot); }
+    #help { right: 14px; top: 64px; padding: 10px 12px; font-size: 11.5px; line-height: 1.75; color: #b9c0cc; text-align: right; }
+    #btn-menu { position: fixed; right: 14px; top: 12px; z-index: 18; flex: none; width: 46px; height: 42px; padding: 0;
+      display: flex; flex-direction: column; align-items: center; justify-content: center; gap: 5px;
+      background: rgba(9, 11, 15, 0.88); border: 1px solid rgba(255, 154, 90, 0.45); border-radius: 10px;
+      box-shadow: 0 4px 18px rgba(0,0,0,0.35); }
+    #btn-menu span { display: block; width: 22px; height: 2.5px; border-radius: 2px; background: var(--accent); }
+    #btn-menu:hover { filter: brightness(1.18); }
+    #settings { position: fixed; inset: 0; display: flex; align-items: center; justify-content: center; padding: 18px;
+      background: rgba(4, 5, 7, 0.68); z-index: 24; }
+    #settings.hidden { display: none !important; }
+    #settings .card { width: min(540px, 92vw); }
+    #settings h2 { margin: 4px 0 14px; font-size: 24px; }
+    .set-row { display: flex; align-items: center; justify-content: space-between; gap: 16px;
+      background: rgba(255,255,255,0.035); border: 1px solid rgba(255,255,255,0.09); border-radius: 12px; padding: 14px 16px; }
+    .set-row b { font-size: 17px; }
+    .set-desc { color: #aeb6c4; font-size: 12.5px; line-height: 1.45; margin-top: 3px; }
+    .toggle-btn { flex: none; width: 112px; padding: 12px 10px; font-size: 16px; letter-spacing: 0.08em;
+      background: #234c36; color: #b8ffd0; border-color: #4bca7f; }
+    .toggle-btn.off { background: #4a2424; color: #ffc0b8; border-color: #d46a5a; }
+    #settings .fine { margin-top: 12px; }
+    #btn-settings-close { width: 100%; flex: none; margin-top: 14px; padding: 11px 14px; font-size: 14px; }
+    #help kbd { color: #fff; background: rgba(255,255,255,0.10); border: 1px solid rgba(255,255,255,0.14);
+      padding: 1px 5px; border-radius: 4px; font-family: ui-monospace, Menlo, Consolas, monospace; font-size: 10.5px; }
+    #help .dim { color: var(--dim); }
+    #status { position: fixed; left: 14px; bottom: 10px; right: 14px; font-size: 11.5px; color: #9aa3b2;
+      text-shadow: 0 1px 2px #000; pointer-events: none; white-space: nowrap; overflow: hidden; text-overflow: ellipsis; }
+    #overlay { position: fixed; inset: 0; display: flex; align-items: center; justify-content: center; padding: 18px;
+      background: radial-gradient(ellipse at 50% 38%, rgba(24, 22, 22, 0.55), rgba(4, 5, 7, 0.90) 70%); z-index: 20; }
+    #overlay.hidden { display: none !important; }
+    .card { width: min(640px, 94vw); max-height: 94vh; overflow: auto; background: rgba(11, 13, 18, 0.94);
+      border: 1px solid rgba(255, 154, 90, 0.38); border-radius: 16px; padding: 24px 26px 20px;
+      box-shadow: 0 24px 80px rgba(0, 0, 0, 0.65); }
+    .eyebrow { color: var(--accent); font-size: 11px; font-weight: 700; letter-spacing: 0.16em; text-transform: uppercase; }
+    h1 { margin: 6px 0 4px; font-size: clamp(30px, 6vw, 46px); letter-spacing: 0.02em; line-height: 1.02; font-weight: 800; }
+    h1 span { color: var(--accent); }
+    .sub { color: #c3c9d4; font-size: 14px; line-height: 1.5; margin: 0 0 14px; }
+    .cols { display: grid; grid-template-columns: 1fr 1fr; gap: 12px; margin: 12px 0 16px; }
+    @media (max-width: 560px) { .cols { grid-template-columns: 1fr; } #help { display: none; } #hud { width: 62vw; } }
+    .box { background: rgba(255,255,255,0.035); border: 1px solid rgba(255,255,255,0.08); border-radius: 10px; padding: 10px 12px; }
+    .box h3 { margin: 0 0 6px; font-size: 11px; letter-spacing: 0.12em; color: var(--accent); text-transform: uppercase; }
+    .box ul { margin: 0; padding-left: 16px; color: #c3c9d4; font-size: 12px; line-height: 1.65; }
+    .box b { color: #fff; }
+    .actions { display: flex; gap: 10px; flex-wrap: wrap; margin: 4px 0 10px; }
+    button { flex: 1 1 200px; cursor: pointer; border-radius: 10px; padding: 13px 16px; font-size: 15px; font-weight: 800;
+      letter-spacing: 0.04em; color: #14161a; background: #d8d5ce; border: 1px solid rgba(255,255,255,0.16);
+      font-family: inherit; }
+    button.primary { background: linear-gradient(180deg, #ffc49c, #ff9a5a); border-color: #ffb38a; }
+    button:disabled { opacity: 0.42; cursor: not-allowed; }
+    button:not(:disabled):hover { filter: brightness(1.07); }
+    #ovstatus { color: var(--dim); font-size: 12px; min-height: 18px; margin-top: 4px; }
+    .fine { color: #737c8d; font-size: 11px; line-height: 1.55; margin: 8px 0 0; }
+    #loading { position: fixed; inset: 0; display: flex; align-items: center; justify-content: center; font-size: 14px;
+      color: #cfd6e2; background: #06070a; z-index: 30; text-align: center; padding: 20px; }
+    #calib { position: fixed; left: 50%; top: 50%; transform: translate(-50%, -50%); width: min(560px, 92vw); z-index: 25;
+      background: rgba(11, 13, 18, 0.94); border: 1px solid rgba(255, 154, 90, 0.42); border-radius: 14px; padding: 18px 20px 14px;
+      box-shadow: 0 24px 80px rgba(0, 0, 0, 0.65); }
+    #calib.hidden { display: none !important; }
+    #calib h2 { margin: 4px 0 10px; font-size: 20px; }
+    #calib .calib-row { display: flex; justify-content: space-between; gap: 12px; font-size: 12.5px; padding: 4px 0;
+      border-bottom: 1px solid rgba(255,255,255,0.08); }
+    #calib .calib-row span { color: var(--accent); font-weight: 700; letter-spacing: 0.06em; }
+    #calib .calib-row b { text-align: right; font-weight: 600; }
+    #calib .fine { margin-top: 10px; }
+    #calib button { margin-top: 10px; flex: none; width: 100%; padding: 9px 12px; font-size: 13px; }
+  </style>
+</head>
+<body>
+  <canvas id="view"></canvas>
+  <div id="hud" class="panel">loading…</div>
+  <div id="help" class="panel"></div>
+  <button id="btn-menu" type="button" aria-label="Settings menu" title="Settings menu (M)"><span></span><span></span><span></span></button>
+  <div id="status">loading…</div>
+
+  <div id="settings" class="hidden" role="dialog" aria-label="Settings">
+    <div class="card">
+      <div class="eyebrow">SETTINGS</div>
+      <h2>Game settings</h2>
+      <div class="set-row">
+        <div>
+          <b>Clothing</b>
+          <div class="set-desc">ON: the NPC wears the hoodie and shorts. OFF: no clothes.</div>
+        </div>
+        <button id="toggle-clothing" class="toggle-btn" type="button" aria-pressed="true">ON</button>
+      </div>
+      <div class="set-row">
+        <div>
+          <b>Hand damage</b>
+          <div class="set-desc">ON: your hands take damage from strikes. OFF: your hands take no damage.</div>
+        </div>
+        <button id="toggle-hand-damage" class="toggle-btn" type="button" aria-pressed="true">ON</button>
+      </div>
+      <p class="fine">On Quest 3S, press the left controller Menu button (three lines) to open this menu. Aim with a controller and press the trigger to select. Bare-knuckle hits to the mouth can break teeth when the punch is hard or repeated.</p>
+      <button id="btn-settings-close" class="primary" type="button">CLOSE</button>
+    </div>
+  </div>
+
+  <div id="overlay">
+    <div class="card">
+      <div class="eyebrow">Quest 3S · WebXR · anatomy test</div>
+      <h1>THE <span>CELL</span></h1>
+      <p class="sub">A padded cell, one human anatomy model, a knife, a hammer and a bare fist. Every strike names the exact
+        muscle, bone, tooth or organ it hits. Bruises evolve over time like real bruises; wounds bleed, trickle and pool.
+        The heart, brain and great vessels are fatal.</p>
+      <div class="cols">
+        <div class="box">
+          <h3>In VR</h3>
+          <ul>
+            <li><b>Right trigger</b> — knife stab where you aim</li>
+            <li><b>Left trigger</b> — hammer blow</li>
+            <li><b>Real swings</b> with knife or hammer also hit</li>
+            <li><b>Right grip</b> — X-ray organs on / off</li>
+            <li><b>Right stick click</b> — switch knife ↔ bare fist</li>
+            <li><b>Left controller Menu (≡)</b> — settings menu (hand damage)</li>
+            <li><b>Left stick</b> move · <b>Right stick</b> turn</li>
+          </ul>
+        </div>
+        <div class="box">
+          <h3>On desktop</h3>
+          <ul>
+            <li><b>Click</b> — knife stab at the cursor</li>
+            <li><b>Shift+Click / Right-click</b> — hammer blow</li>
+            <li><b>Middle-click / F</b> — bare-fist punch</li>
+            <li><b>X</b> — X-ray organs · <b>R</b> — reset</li>
+            <li><b>M</b> — settings menu (hand damage ON / OFF)</li>
+            <li><b>K</b> — knockdown · <b>H</b> — head onto concrete</li>
+            <li><b>T</b> — grab chest and toss him across the cell</li>
+            <li>drag — orbit · wheel — zoom</li>
+          </ul>
+        </div>
+      </div>
+      <div class="actions">
+        <button id="btn-vr" disabled>CHECKING VR…</button>
+        <button id="btn-desktop" disabled>DESKTOP MODE</button>
+      </div>
+      <div id="ovstatus">Loading the cell, the NPC and the anatomy data…</div>
+      <p class="fine">On the Quest 3S: open this link in Meta Quest Browser, wait for “Ready”, then tap <b>ENTER VR</b>.
+        No install, no cable. A 30 cm blade that reaches the heart kills the NPC in about 1 second.
+        Assets: Z-Anatomy (CC BY-SA 4.0; BodyParts3D CC BY-SA 2.1 Japan) · FreeBuff Combat Core · padded cell by Mark Fowler (hypnagogia) · hammer Poly Haven (CC0) · knife 3D-mon (CC BY-NC-ND placeholder).</p>
+    </div>
+  </div>
+
+  <div id="calib" class="hidden">
+    <div class="eyebrow">HEIGHT CALIBRATION &amp; SCALE NORMALIZATION</div>
+    <h2>Player calibration</h2>
+    <div id="calib-body"></div>
+    <button id="btn-calib-done">DONE</button>
+  </div>
+  <div id="loading">loading the cell, the NPC and the anatomy data…</div>
+  <script type="module" src="./dist/bundle.js"></script>
+</body>
+</html>

@@ -1,0 +1,22 @@
+# v23 manifest (flaying layers, fists + finger bones, elbow / hood fixes, arm-hand alignment)
+
+- baked asset: `game/assets/npc_dummy.glb` 3,933,876 bytes (re-baked by `work/v20_bake_dummy.py`); skeleton now 45 joints (15 body bones + 30 finger bones `joint_finger_<finger>_<1..3>_<L|R>` under the hand bones); finger skin + finger skeleton parts are weighted to their own finger bone; forearm end sheared inboard to the wrist pivot and palm + fingers shifted so the palm top meets the forearm end (no forearm stub through the fist).
+- files changed:
+  - `work/v20_bake_dummy.py`: finger joints as real bones (nodes, IBM, skin joints, weights via `wbone()`), finger parts bound to their own joint (skeleton `_a`/`_b` parts map to the same joint), v23b wrist/hand alignment (`FIX`, `_shear`, `_handshift` on forearm/hand skin-fat-muscle-skeleton parts, addon finger parts, sleeve cloth and `FINGER_REST`).
+  - `src/npcActor.js`:
+    - cloth materials `THREE.DoubleSide` (inside of hood / sleeves / shorts shows fabric).
+    - `_fingers` / `_fingerUpdate` / `setFingers`: finger bones curl (guard up -> fist ~1.0, else relaxed ~0.2).
+    - elbow weight blend on skin, fat and muscle layers (rest y 1.07 ± 0.075, 1,812 verts): soft elbow instead of a rigid corner poking through the sleeve.
+    - flaying layers: `_flayInit/_flayReveal/_flayReset/_flayRemove/_flayAt/_bodyHits/_regionAtPoint/flaySummary`; knife stab, knife slash and hammer call `_flayAt` and return `flay` in the hit record; skin -> fat -> muscles are removed (triangles) in a sphere at the hit, deeper layers use slightly smaller radius; fat / organ / skeleton meshes are switched on and the muscle layer is drawn; `triMap` keeps the muscle triangle -> part labels correct; skin mesh is a ray fallback through a muscle hole.
+    - skin mask: hood no longer masks the head (face), mask depth is clamped to 4 mm while the flay layers are open (fat shell stays under the skin), full depth restored when `_flayReset` closes the layers; mask now 1,727 verts (sleeve L 244, torso 726, sleeve R 220, hip 227, leg L 146, leg R 164).
+  - `src/main.js`: test hooks `flay(point, radius)`, `flayState()`, `fingerCurl(curl)` (the old `fingers()` summary hook is kept).
+- dev checks (synthetic, headless Chrome on dev server):
+  - bones 45, finger bones 30, cloth side 2 (DoubleSide); guard stance: curl 1.0, mask 1,727 verts applied, elbow blend 1,812 verts; screenshots `v23_guard_final1.png` (hood interior visible, no elbow / forearm skin through sleeves, fists with curled fingers attached to the wrist, no yellow fat at the elbows once the fat layer is shown).
+  - flaying by hook, bare belly: `g.flay(p, 0.085)` x3 -> skin 16 tris, fat 13, muscles 593; visible hole shows yellow fat ring, red muscle, organs and spine (`v23_flay_belly3.png`).
+  - flaying by knife slash (`slashRay` across the belly, speed 5.5, 4 swings): skin 18 -> skin 7 -> fat 17 -> muscles 81, layers on, hit records carry `flay`; further slashes over the hole hit skin or nothing, a stab through the hole still lands and opens a cavity; `reset()` restores all indices (22060 / 6228 / 24948 tris) and hides the layers.
+- previews: `previews/v23_guard_fist2.png`, `v23_guard_fist3.png`, `v23_guard_fist4.png`, `v23_guard_final1.png`, `v23_sleeve_zoom1.png`, `v23_flay_belly1.png`, `v23_flay_belly2.png`, `v23_flay_belly3.png`.
+- known remaining gaps:
+  - flaying removes whole triangles, so the hole edge is angular (skin part triangles are large, ~5 cm).
+  - first 2–3 frames of a reset still show the bind pose; hands blend to the relaxed hang, then the guard comes up with fists.
+  - not checked on a real Quest 3S headset.
+- v23 bundle sha256 `4caf7d918c2e00776499f1835c02da806e31da65011418804b0964b27e4b7647`; npc_dummy.glb sha256 `877c1c6703b18b0dacff43b1cd5a3fc8ed5ded92a06fcdb7d9a457c782dd0bbd` (3,933,876 bytes).

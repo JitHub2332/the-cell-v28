@@ -1,0 +1,328 @@
+{
+  "note": "Rest transforms of the 15 combat-core bodies at stature ST = 1.701/1.78, neutral posture, facing -Z; anatomical left = -X (core Left* bones sit at +X and drive anatomical-right regions).",
+  "stature": 0.955618,
+  "height_m": 1.701,
+  "referenceHeight_m": 1.78,
+  "bones": {
+    "pelvis": {
+      "bone": "Hips",
+      "parent": null,
+      "joint": null,
+      "restPosition": [
+        0.0,
+        0.9078,
+        0.0
+      ],
+      "restQuaternion": [
+        0.0,
+        0.0,
+        0.0,
+        1.0
+      ],
+      "capsule": {
+        "r": 0.1195,
+        "hh": 0.0573
+      }
+    },
+    "chest": {
+      "bone": "Chest",
+      "parent": "pelvis",
+      "joint": "spine",
+      "restPosition": [
+        0.0,
+        1.2136,
+        0.0
+      ],
+      "restQuaternion": [
+        0.0,
+        0.0,
+        0.0,
+        1.0
+      ],
+      "capsule": {
+        "r": 0.1433,
+        "hh": 0.1338
+      }
+    },
+    "head": {
+      "bone": "Head",
+      "parent": "chest",
+      "joint": "neck",
+      "restPosition": [
+        0.0,
+        1.529,
+        0.0
+      ],
+      "restQuaternion": [
+        0.0,
+        0.0,
+        0.0,
+        1.0
+      ],
+      "capsule": {
+        "r": 0.1051,
+        "hh": 0.0096
+      }
+    },
+    "uarmL": {
+      "bone": "LeftUpperArm",
+      "parent": "chest",
+      "joint": "shL",
+      "restPosition": [
+        0.1863,
+        1.2423,
+        0.0
+      ],
+      "restQuaternion": [
+        0.0,
+        0.0,
+        0.0,
+        1.0
+      ],
+      "capsule": {
+        "r": 0.0526,
+        "hh": 0.0812
+      }
+    },
+    "farmL": {
+      "bone": "LeftLowerArm",
+      "parent": "uarmL",
+      "joint": "elL",
+      "restPosition": [
+        0.1863,
+        0.9795,
+        0.0
+      ],
+      "restQuaternion": [
+        0.0,
+        0.0,
+        0.0,
+        1.0
+      ],
+      "capsule": {
+        "r": 0.0478,
+        "hh": 0.0812
+      }
+    },
+    "handL": {
+      "bone": "LeftHand",
+      "parent": "farmL",
+      "joint": "wrL",
+      "restPosition": [
+        0.1863,
+        0.8123,
+        0.0
+      ],
+      "restQuaternion": [
+        0.0,
+        0.0,
+        0.0,
+        1.0
+      ],
+      "capsule": {
+        "r": 0.0573,
+        "hh": 0.0096
+      }
+    },
+    "uarmR": {
+      "bone": "RightUpperArm",
+      "parent": "chest",
+      "joint": "shR",
+      "restPosition": [
+        -0.1863,
+        1.2423,
+        0.0
+      ],
+      "restQuaternion": [
+        0.0,
+        0.0,
+        0.0,
+        1.0
+      ],
+      "capsule": {
+        "r": 0.0526,
+        "hh": 0.0812
+      }
+    },
+    "farmR": {
+      "bone": "RightLowerArm",
+      "parent": "uarmR",
+      "joint": "elR",
+      "restPosition": [
+        -0.1863,
+        0.9795,
+        0.0
+      ],
+      "restQuaternion": [
+        0.0,
+        0.0,
+        0.0,
+        1.0
+      ],
+      "capsule": {
+        "r": 0.0478,
+        "hh": 0.0812
+      }
+    },
+    "handR": {
+      "bone": "RightHand",
+      "parent": "farmR",
+      "joint": "wrR",
+      "restPosition": [
+        -0.1863,
+        0.8123,
+        0.0
+      ],
+      "restQuaternion": [
+        0.0,
+        0.0,
+        0.0,
+        1.0
+      ],
+      "capsule": {
+        "r": 0.0573,
+        "hh": 0.0096
+      }
+    },
+    "thighL": {
+      "bone": "LeftUpperLeg",
+      "parent": "pelvis",
+      "joint": "hipL",
+      "restPosition": [
+        0.0956,
+        0.6689,
+        0.0
+      ],
+      "restQuaternion": [
+        0.0,
+        0.0,
+        0.0,
+        1.0
+      ],
+      "capsule": {
+        "r": 0.0764,
+        "hh": 0.1338
+      }
+    },
+    "shinL": {
+      "bone": "LeftLowerLeg",
+      "parent": "thighL",
+      "joint": "knL",
+      "restPosition": [
+        0.0956,
+        0.263,
+        0.0078
+      ],
+      "restQuaternion": [
+        -0.019999,
+        0.0,
+        0.0,
+        0.9998
+      ],
+      "capsule": {
+        "r": 0.0669,
+        "hh": 0.129
+      }
+    },
+    "footL": {
+      "bone": "LeftFoot",
+      "parent": "shinL",
+      "joint": "anL",
+      "restPosition": [
+        0.0956,
+        0.0405,
+        -0.0311
+      ],
+      "restQuaternion": [
+        -0.019999,
+        0.0,
+        0.0,
+        0.9998
+      ],
+      "capsule": {
+        "r": 0.0526,
+        "hh": 0.086
+      }
+    },
+    "thighR": {
+      "bone": "RightUpperLeg",
+      "parent": "pelvis",
+      "joint": "hipR",
+      "restPosition": [
+        -0.0956,
+        0.6689,
+        0.0
+      ],
+      "restQuaternion": [
+        0.0,
+        0.0,
+        0.0,
+        1.0
+      ],
+      "capsule": {
+        "r": 0.0764,
+        "hh": 0.1338
+      }
+    },
+    "shinR": {
+      "bone": "RightLowerLeg",
+      "parent": "thighR",
+      "joint": "knR",
+      "restPosition": [
+        -0.0956,
+        0.263,
+        0.0078
+      ],
+      "restQuaternion": [
+        -0.019999,
+        0.0,
+        0.0,
+        0.9998
+      ],
+      "capsule": {
+        "r": 0.0669,
+        "hh": 0.129
+      }
+    },
+    "footR": {
+      "bone": "RightFoot",
+      "parent": "shinR",
+      "joint": "anR",
+      "restPosition": [
+        -0.0956,
+        0.0405,
+        -0.0311
+      ],
+      "restQuaternion": [
+        -0.019999,
+        0.0,
+        0.0,
+        0.9998
+      ],
+      "capsule": {
+        "r": 0.0526,
+        "hh": 0.086
+      }
+    }
+  },
+  "regionToBone": {
+    "0": "head",
+    "1": "head+chest",
+    "2": "chest",
+    "3": "pelvis",
+    "4": "uarmR",
+    "5": "uarmL",
+    "6": "farmR",
+    "7": "farmL",
+    "8": "handR",
+    "9": "handL",
+    "10": "thighR",
+    "11": "thighL",
+    "12": "shinR",
+    "13": "shinL",
+    "14": "footR",
+    "15": "footL"
+  },
+  "statureMin": 0.85,
+  "statureMax": 1.12
+}

@@ -1,0 +1,134 @@
+{
+ "source_unreadable": [
+  [
+   "Distal phalanx of first finger of foot.r",
+   466,
+   "replaced by 1.6 cm marker (source mesh unreadable)"
+  ],
+  [
+   "Distal phalanx of first finger of foot.l",
+   466,
+   "replaced by 1.6 cm marker (source mesh unreadable)"
+  ],
+  [
+   "Interspinous ligaments",
+   48,
+   "replaced by 1.6 cm marker (source mesh unreadable)"
+  ],
+  [
+   "Collateral interphalangeal ligaments of hand.r",
+   152,
+   "replaced by 1.6 cm marker (source mesh unreadable)"
+  ],
+  [
+   "Collateral interphalangeal ligaments of hand.l",
+   152,
+   "replaced by 1.6 cm marker (source mesh unreadable)"
+  ],
+  [
+   "Pubic symphysis",
+   104,
+   "replaced by 1.6 cm marker (source mesh unreadable)"
+  ],
+  [
+   "Interpubic disc",
+   104,
+   "replaced by 1.6 cm marker (source mesh unreadable)"
+  ],
+  [
+   "Precaecal nodes",
+   336,
+   "replaced by 1.6 cm marker (source mesh unreadable)"
+  ],
+  [
+   "Oral region.r",
+   261,
+   "replaced by 1.6 cm marker (source mesh unreadable)"
+  ],
+  [
+   "Oral region.l",
+   261,
+   "replaced by 1.6 cm marker (source mesh unreadable)"
+  ]
+ ],
+ "v3_giant_triangles_removed": {},
+ "v3_1_organ_fixes": [
+  {
+   "part": 98,
+   "name": "Middle phalanx of fourth finger of foot",
+   "side": "right",
+   "was_center": [
+    0.112,
+    0.034,
+    -0.176
+   ],
+   "now_center": [
+    0.128,
+    0.007,
+    -0.095
+   ],
+   "was_size_cm": null
+  },
+  {
+   "part": 200,
+   "name": "Middle phalanx of fourth finger of foot",
+   "side": "left",
+   "was_center": [
+    -0.112,
+    0.034,
+    -0.176
+   ],
+   "now_center": [
+    -0.129,
+    0.008,
+    -0.095
+   ],
+   "was_size_cm": null
+  },
+  {
+   "part": 275,
+   "name": "Nuchal ligament",
+   "was_center": [
+    -0.004,
+    -0.005,
+    0.005
+   ],
+   "now_center": [
+    0.0,
+    1.514,
+    0.056
+   ],
+   "weights": "Head/Chest blend by height"
+  },
+  {
+   "part": 272,
+   "name": "Interspinous ligaments (marker)",
+   "was_center": [
+    0.018,
+    -0.001,
+    0.003
+   ],
+   "now_center": [
+    0.0,
+    1.3,
+    0.093
+   ],
+   "weights": "Chest"
+  },
+  {
+   "part": 1152,
+   "name": "Medial reticulospinal tract",
+   "was_center": [
+    0.003,
+    1.344,
+    0.043
+   ],
+   "now_center": [
+    -0.005,
+    1.291,
+    0.067
+   ],
+   "note": "was a 20 cm front-to-back stick; now vertical inside spinal dura, bone weights unchanged"
+  }
+ ]
+}

@@ -1,0 +1,595 @@
+{
+ "version": 1,
+ "voice": {
+  "slap": [
+   "voice/slap_1.mp3",
+   "voice/slap_2.mp3"
+  ],
+  "head_light": [
+   "voice/head_light_1.mp3",
+   "voice/head_light_2.mp3",
+   "voice/head_light_3.mp3"
+  ],
+  "head_hard": [
+   "voice/head_hard_1.mp3",
+   "voice/head_hard_2.mp3",
+   "voice/head_hard_3.mp3"
+  ],
+  "body_hard": [
+   "voice/body_hard_1.mp3",
+   "voice/body_hard_2.mp3",
+   "voice/body_hard_3.mp3",
+   "voice/body_hard_4.mp3"
+  ],
+  "body_soft": [
+   "voice/body_soft_1.mp3",
+   "voice/body_soft_2.mp3",
+   "voice/body_soft_3.mp3"
+  ],
+  "stab": [
+   "voice/stab_1.mp3",
+   "voice/stab_2.mp3",
+   "voice/stab_3.mp3",
+   "voice/stab_4.mp3"
+  ],
+  "ribs": [
+   "voice/ribs_1.mp3",
+   "voice/ribs_2.mp3"
+  ],
+  "limb": [
+   "voice/limb_1.mp3",
+   "voice/limb_2.mp3",
+   "voice/limb_3.mp3",
+   "voice/limb_4.mp3",
+   "voice/limb_5.mp3",
+   "voice/limb_6.mp3"
+  ],
+  "picked_up": [
+   "voice/picked_up_1.mp3",
+   "voice/picked_up_2.mp3",
+   "voice/picked_up_3.mp3"
+  ],
+  "grabbed_injured": [
+   "voice/grabbed_injured_1.mp3",
+   "voice/grabbed_injured_2.mp3",
+   "voice/grabbed_injured_3.mp3",
+   "voice/grabbed_injured_4.mp3"
+  ],
+  "severed": [
+   "voice/severed_1.mp3",
+   "voice/severed_2.mp3",
+   "voice/severed_3.mp3",
+   "voice/severed_4.mp3"
+  ],
+  "choked": [
+   "voice/choked_1a.mp3",
+   "voice/choked_1b.mp3",
+   "voice/choked_1c.mp3",
+   "voice/choked_2a.mp3",
+   "voice/choked_2b.mp3",
+   "voice/choked_2c.mp3"
+  ]
+ },
+ "vocalGain": {
+  "slap": 0.92,
+  "head_light": 0.9,
+  "head_hard": 1.05,
+  "body_hard": 1.05,
+  "body_soft": 0.82,
+  "stab": 1.05,
+  "ribs": 1.05,
+  "limb": 1.05,
+  "picked_up": 0.92,
+  "grabbed_injured": 1.0,
+  "severed": 1.08,
+  "choked": 0.95
+ },
+ "sfxFiles": [
+  "sfx/body_a.wav",
+  "sfx/body_b.wav",
+  "sfx/body_c.wav",
+  "sfx/body_d.wav",
+  "sfx/body_e.wav",
+  "sfx/body_f.wav",
+  "sfx/body_g.wav",
+  "sfx/crack_a.wav",
+  "sfx/crack_b.wav",
+  "sfx/crack_c.wav",
+  "sfx/crack_d.wav",
+  "sfx/crack_e.wav",
+  "sfx/fall_a.wav",
+  "sfx/fall_b.wav",
+  "sfx/fall_c.wav",
+  "sfx/fall_d.wav",
+  "sfx/ground_a.wav",
+  "sfx/heavy_a.wav",
+  "sfx/heavy_b.wav",
+  "sfx/heavy_c.wav",
+  "sfx/jab_a.wav",
+  "sfx/kick_a.wav",
+  "sfx/power_a.wav",
+  "sfx/power_b.wav",
+  "sfx/power_c.wav",
+  "sfx/power_d.wav",
+  "sfx/punch_a.wav",
+  "sfx/punch_b.wav",
+  "sfx/punch_c.wav",
+  "sfx/punch_d.wav",
+  "sfx/punch_hand_a.wav",
+  "sfx/punch_hand_b.wav",
+  "sfx/slam_a.wav",
+  "sfx/slam_b.wav",
+  "sfx/slam_c.wav",
+  "sfx/slam_d.wav",
+  "sfx/slam_e.wav",
+  "sfx/slap_a.wav",
+  "sfx/slap_b.wav",
+  "sfx/slap_c.wav",
+  "sfx/slap_d.wav",
+  "sfx/slap_e.wav",
+  "sfx/slash_a.wav",
+  "sfx/slash_b.wav",
+  "sfx/slash_c.wav",
+  "sfx/slash_d.wav",
+  "sfx/smack_a.wav",
+  "sfx/smack_b.wav",
+  "sfx/smack_c.wav",
+  "sfx/smack_d.wav",
+  "sfx/stab_a.wav",
+  "sfx/stab_b.wav",
+  "sfx/stab_c.wav",
+  "sfx/wet_a.wav",
+  "sfx/wet_b.wav",
+  "sfx/wet_c.wav",
+  "sfx/wet_d.wav",
+  "sfx/wet_e.wav"
+ ],
+ "banks": {
+  "punch": [
+   "punch_a",
+   "punch_b",
+   "punch_c",
+   "punch_d",
+   "punch_hand_a",
+   "punch_hand_b"
+  ],
+  "power": [
+   "power_a",
+   "power_b",
+   "power_c",
+   "power_d",
+   "kick_a"
+  ],
+  "heavy": [
+   "heavy_a",
+   "heavy_b",
+   "heavy_c",
+   "body_g"
+  ],
+  "smack": [
+   "smack_a",
+   "smack_b",
+   "smack_c",
+   "smack_d",
+   "jab_a"
+  ],
+  "body": [
+   "body_a",
+   "body_b",
+   "body_c",
+   "body_d",
+   "body_e",
+   "body_f"
+  ],
+  "slap": [
+   "slap_a",
+   "slap_b",
+   "slap_c",
+   "slap_d",
+   "slap_e"
+  ],
+  "slam": [
+   "slam_a",
+   "slam_b",
+   "slam_c",
+   "slam_d",
+   "slam_e"
+  ],
+  "fall": [
+   "fall_a",
+   "fall_b",
+   "fall_c",
+   "fall_d",
+   "ground_a"
+  ],
+  "crack": [
+   "crack_a",
+   "crack_b",
+   "crack_c",
+   "crack_d",
+   "crack_e"
+  ],
+  "stab": [
+   "stab_a",
+   "stab_b",
+   "stab_c"
+  ],
+  "slash": [
+   "slash_a",
+   "slash_b",
+   "slash_c",
+   "slash_d"
+  ],
+  "wet": [
+   "wet_a",
+   "wet_b",
+   "wet_c",
+   "wet_d",
+   "wet_e"
+  ]
+ },
+ "recipes": {
+  "punch_light": [
+   {
+    "from": "punch",
+    "gain": 0.52,
+    "rate": [
+     0.98,
+     1.05
+    ]
+   },
+   {
+    "from": "smack",
+    "gain": 0.3,
+    "rate": [
+     0.97,
+     1.05
+    ],
+    "delay": [
+     0.0,
+     0.006
+    ]
+   }
+  ],
+  "punch_med": [
+   {
+    "from": "punch",
+    "gain": 0.72,
+    "rate": [
+     0.95,
+     1.02
+    ]
+   },
+   {
+    "from": "smack",
+    "gain": 0.42,
+    "rate": [
+     0.95,
+     1.03
+    ],
+    "delay": [
+     0.0,
+     0.005
+    ]
+   },
+   {
+    "from": "body",
+    "gain": 0.3,
+    "rate": [
+     0.94,
+     1.0
+    ]
+   }
+  ],
+  "punch_hard": [
+   {
+    "from": "punch",
+    "gain": 0.86,
+    "rate": [
+     0.93,
+     1.0
+    ]
+   },
+   {
+    "from": "heavy",
+    "gain": 0.55,
+    "rate": [
+     0.94,
+     1.0
+    ]
+   },
+   {
+    "from": "smack",
+    "gain": 0.5,
+    "rate": [
+     0.94,
+     1.02
+    ],
+    "delay": [
+     0.0,
+     0.006
+    ]
+   },
+   {
+    "from": "body",
+    "gain": 0.4,
+    "rate": [
+     0.92,
+     0.99
+    ]
+   }
+  ],
+  "head_light": [
+   {
+    "from": "smack",
+    "gain": 0.46,
+    "rate": [
+     0.97,
+     1.04
+    ]
+   },
+   {
+    "from": "punch",
+    "gain": 0.42,
+    "rate": [
+     0.98,
+     1.05
+    ]
+   }
+  ],
+  "head_hard": [
+   {
+    "from": "punch",
+    "gain": 0.86,
+    "rate": [
+     0.94,
+     1.01
+    ]
+   },
+   {
+    "from": "smack",
+    "gain": 0.62,
+    "rate": [
+     0.94,
+     1.02
+    ],
+    "delay": [
+     0.0,
+     0.005
+    ]
+   },
+   {
+    "from": "heavy",
+    "gain": 0.42,
+    "rate": [
+     0.94,
+     1.0
+    ]
+   }
+  ],
+  "slap": [
+   {
+    "from": "slap",
+    "gain": 0.86,
+    "rate": [
+     0.96,
+     1.05
+    ]
+   },
+   {
+    "from": "smack",
+    "gain": 0.18,
+    "rate": [
+     0.97,
+     1.05
+    ],
+    "delay": [
+     0.0,
+     0.004
+    ]
+   }
+  ],
+  "body_hit": [
+   {
+    "from": "body",
+    "gain": 0.72,
+    "rate": [
+     0.95,
+     1.03
+    ]
+   },
+   {
+    "from": "punch",
+    "gain": 0.46,
+    "rate": [
+     0.96,
+     1.03
+    ]
+   },
+   {
+    "from": "smack",
+    "gain": 0.22,
+    "rate": [
+     0.95,
+     1.03
+    ]
+   }
+  ],
+  "body_hit_hard": [
+   {
+    "from": "body",
+    "gain": 0.86,
+    "rate": [
+     0.93,
+     1.0
+    ]
+   },
+   {
+    "from": "power",
+    "gain": 0.66,
+    "rate": [
+     0.94,
+     1.0
+    ]
+   },
+   {
+    "from": "heavy",
+    "gain": 0.4,
+    "rate": [
+     0.93,
+     1.0
+    ]
+   }
+  ],
+  "hammer": [
+   {
+    "from": "power",
+    "gain": 0.92,
+    "rate": [
+     0.85,
+     0.92
+    ]
+   },
+   {
+    "from": "heavy",
+    "gain": 0.6,
+    "rate": [
+     0.86,
+     0.94
+    ]
+   },
+   {
+    "from": "smack",
+    "gain": 0.55,
+    "rate": [
+     0.88,
+     0.95
+    ],
+    "delay": [
+     0.0,
+     0.006
+    ]
+   },
+   {
+    "from": "crack",
+    "gain": 0.3,
+    "rate": [
+     0.92,
+     0.98
+    ],
+    "delay": [
+     0.012,
+     0.03
+    ]
+   }
+  ],
+  "stab": [
+   {
+    "from": "stab",
+    "gain": 0.82,
+    "rate": [
+     0.95,
+     1.04
+    ]
+   },
+   {
+    "from": "wet",
+    "gain": 0.34,
+    "rate": [
+     0.95,
+     1.05
+    ],
+    "delay": [
+     0.02,
+     0.06
+    ]
+   }
+  ],
+  "slash": [
+   {
+    "from": "slash",
+    "gain": 0.82,
+    "rate": [
+     0.95,
+     1.05
+    ]
+   },
+   {
+    "from": "wet",
+    "gain": 0.24,
+    "rate": [
+     0.95,
+     1.05
+    ],
+    "delay": [
+     0.03,
+     0.08
+    ]
+   }
+  ],
+  "slam_hard": [
+   {
+    "from": "slam",
+    "gain": 0.95,
+    "rate": [
+     0.94,
+     1.0
+    ]
+   },
+   {
+    "from": "fall",
+    "gain": 0.45,
+    "rate": [
+     0.92,
+     1.0
+    ]
+   },
+   {
+    "from": "body",
+    "gain": 0.35,
+    "rate": [
+     0.93,
+     1.0
+    ]
+   }
+  ],
+  "slam_soft": [
+   {
+    "from": "fall",
+    "gain": 0.58,
+    "rate": [
+     0.95,
+     1.05
+    ]
+   },
+   {
+    "from": "body",
+    "gain": 0.3,
+    "rate": [
+     0.94,
+     1.02
+    ]
+   }
+  ],
+  "bone": [
+   {
+    "from": "crack",
+    "gain": 0.82,
+    "rate": [
+     0.94,
+     1.03
+    ]
+   }
+  ],
+  "wet": [
+   {
+    "from": "wet",
+    "gain": 0.55,
+    "rate": [
+     0.95,
+     1.05
+    ]
+   }
+  ]
+ }
+}
